@@ -1,0 +1,154 @@
+{
+  "configuration": {
+    "path": "configs\\popularity.json",
+    "prior_weight": 10.0,
+    "prior_weight_rationale": "A prior weight of 10 gives the global training mean the same score weight as ten reviews. It moderates small-sample ratings while still allowing well-supported product ratings to dominate; it is a Bayesian smoothing strength, not a review-count cutoff or percentile threshold.",
+    "sha256": "852587e9e8e879a6cab975c8ef79f011a82722bf821357b46574e0966fdf4085",
+    "top_n": 10
+  },
+  "data_quality": {
+    "join_validation": "one_to_one between unique rated review products and unique metadata parent_asin keys; left join retains products without metadata.",
+    "metadata_average_rating_column_present_but_unused": true,
+    "metadata_duplicate_parent_asin_rows": 0,
+    "metadata_null_parent_asin_rows": 0,
+    "metadata_product_count": 112590,
+    "metadata_products_without_training_reviews": 25,
+    "metadata_rating_number_column_present_but_unused": true,
+    "metadata_rows_with_duplicate_parent_asin": 0,
+    "metadata_rows_with_null_parent_asin": 0,
+    "missing_rating_rows_excluded": 0,
+    "products_with_null_title_after_join": 0,
+    "rating_policy": "Null training ratings are excluded and counted; non-null invalid ratings are rejected.",
+    "recommendable_product_count": 112565,
+    "reviewed_product_count": 112565,
+    "reviewed_products_without_metadata": 0,
+    "training_review_rows_received": 701528,
+    "training_review_rows_used": 701528,
+    "training_review_rows_with_null_parent_asin": 0,
+    "training_review_rows_with_null_rating": 0
+  },
+  "global_training_rating_mean": 3.9602453501499584,
+  "ignored_catalog_aggregate_fields": [
+    "average_rating",
+    "rating_number"
+  ],
+  "model": "bayesian_popularity",
+  "outputs": {
+    "json_report": "reports/popularity_report.json",
+    "markdown_report": "reports/popularity_report.md"
+  },
+  "prior_weight": 10.0,
+  "product_count": 112565,
+  "report_version": 1,
+  "review_count_used": 701528,
+  "score_formula": "(v * R + m * C) / (v + m)",
+  "score_inputs": [
+    "training_reviews.parent_asin",
+    "training_reviews.rating"
+  ],
+  "sources": {
+    "metadata": {
+      "path": "C:\\Users\\Yash Kumar Roy\\Desktop\\NexaRecommend\\data\\processed\\metadata.parquet",
+      "sha256": "b2778e4db958fba52e824d96406c00f6d3240ddf324f91b0b7b3fcd7edf31373",
+      "size_bytes": 54286499
+    },
+    "training_reviews": {
+      "path": "C:\\Users\\Yash Kumar Roy\\Desktop\\NexaRecommend\\data\\processed\\reviews.parquet",
+      "sha256": "7c170a6a8d82258aa9f8aeb0885566f85f96cce765758ecedced36de570e2e10",
+      "size_bytes": 131626265
+    }
+  },
+  "top_recommendations": [
+    {
+      "average_rating": 4.94017094017094,
+      "explanation": "Based on 117 training reviews, with a 4.9/5 average rating; smoothed popularity score 4.86/5.",
+      "interaction_count": 117,
+      "parent_asin": "B00H3WGN9K",
+      "popularity_score": 4.863011444893697,
+      "rank": 1,
+      "title": "Organic Luxury Handmade 4 Bar Soap Gift Set by KEOMI NATURALS - Gift Boxed & Ready to Give - 100% Pure Essential Oils - PAMPER THEM w/LUXURY WHILE LIFTING THEIR SPIRITS"
+    },
+    {
+      "average_rating": 4.900943396226415,
+      "explanation": "Based on 212 training reviews, with a 4.9/5 average rating; smoothed popularity score 4.86/5.",
+      "interaction_count": 212,
+      "parent_asin": "B01N47XMWS",
+      "popularity_score": 4.858569610367115,
+      "rank": 2,
+      "title": "1.5\" Heart Shape Kraft Paper Thank You Adhesive Label, 500 Stickers per Roll, Love Shape, 1-1/2 Inch"
+    },
+    {
+      "average_rating": 4.9245283018867925,
+      "explanation": "Based on 106 training reviews, with a 4.9/5 average rating; smoothed popularity score 4.84/5.",
+      "interaction_count": 106,
+      "parent_asin": "B07C97XHJH",
+      "popularity_score": 4.841400461219823,
+      "rank": 3,
+      "title": "Unicorn Hair Ties and Bracelet Party Favors - 8 Pack (16 pieces) – Girls Birthday Party - Premium Quality and Unique Design"
+    },
+    {
+      "average_rating": 4.845620121422376,
+      "explanation": "Based on 1153 training reviews, with a 4.8/5 average rating; smoothed popularity score 4.84/5.",
+      "interaction_count": 1153,
+      "parent_asin": "B0C9CWKY9G",
+      "popularity_score": 4.838007268702923,
+      "rank": 4,
+      "title": "Picoway 20 Pack Mouse Ears Solid Black and Red Bow Headband"
+    },
+    {
+      "average_rating": 4.927083333333333,
+      "explanation": "Based on 96 training reviews, with a 4.9/5 average rating; smoothed popularity score 4.84/5.",
+      "interaction_count": 96,
+      "parent_asin": "B07M6MXTH2",
+      "popularity_score": 4.835872202844335,
+      "rank": 5,
+      "title": "Beinou Hair Bow Holder Unicorn Headband Holder Hair Clips Organizer Metal Hoop Hairbow Hanger Alligater Clips Hair Accessories Storage Hair Barrettes Organizer (Hot Pink)"
+    },
+    {
+      "average_rating": 4.928571428571429,
+      "explanation": "Based on 84 training reviews, with a 4.9/5 average rating; smoothed popularity score 4.83/5.",
+      "interaction_count": 84,
+      "parent_asin": "B07DT5FHY4",
+      "popularity_score": 4.8255580159733995,
+      "rank": 6,
+      "title": "100 Pcs Disposable Eyelash Mascara Brushes Wands Applicator Makeup Kits"
+    },
+    {
+      "average_rating": 4.861751152073733,
+      "explanation": "Based on 217 training reviews, with a 4.9/5 average rating; smoothed popularity score 4.82/5.",
+      "interaction_count": 217,
+      "parent_asin": "B00KL0HV56",
+      "popularity_score": 4.822037240094712,
+      "rank": 7,
+      "title": "Shea Butter -100% Pure RAW Unrefined African Shea Butter - FREE E-Book! - 16 Oz. Ivory - From Ghana"
+    },
+    {
+      "average_rating": 4.901960784313726,
+      "explanation": "Based on 102 training reviews, with a 4.9/5 average rating; smoothed popularity score 4.82/5.",
+      "interaction_count": 102,
+      "parent_asin": "B01I5MFUZ4",
+      "popularity_score": 4.817879049120533,
+      "rank": 8,
+      "title": "Suavecito Men's 5 PC Hair Kit - Original & Firme (Strong) Hold Medium Shine Pomade, Reworkable Hair Cream and Grooming Spray, Large Deluxe Comb"
+    },
+    {
+      "average_rating": 4.849557522123894,
+      "explanation": "Based on 226 training reviews, with a 4.8/5 average rating; smoothed popularity score 4.81/5.",
+      "interaction_count": 226,
+      "parent_asin": "B07P6TN5RF",
+      "popularity_score": 4.811874802972456,
+      "rank": 9,
+      "title": "NEWTGAN 20 PCS Mouse Ears for Birthday Party Theme Park Costume Play Celebration for Boys and Girls …"
+    },
+    {
+      "average_rating": 4.950819672131147,
+      "explanation": "Based on 61 training reviews, with a 5.0/5 average rating; smoothed popularity score 4.81/5.",
+      "interaction_count": 61,
+      "parent_asin": "B093GRLKB9",
+      "popularity_score": 4.811302161992951,
+      "rank": 10,
+      "title": "LAVONE Toy"
+    }
+  ],
+  "training_data_scope": "All rows in the configured processed review file; no train/test split has been performed in this milestone."
+}

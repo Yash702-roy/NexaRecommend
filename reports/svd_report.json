@@ -1,0 +1,370 @@
+{
+  "dataset": {
+    "aggregated_interaction_count": 693929,
+    "asin_and_parent_asin_are_distinct": true,
+    "duplicate_policy": "mean",
+    "duplicate_rows_aggregated": 7599,
+    "duplicate_user_product_rows": 7599,
+    "input_review_rows": 701528,
+    "invalid_rating_rows": 0,
+    "null_parent_asin_rows": 0,
+    "null_rating_rows": 0,
+    "null_rows_excluded": 0,
+    "null_user_id_rows": 0,
+    "product_interactions": {
+      "max": 1952,
+      "median": 2.0,
+      "min": 1,
+      "p90": 11.0,
+      "p99": 72.0
+    },
+    "products_without_metadata": 0,
+    "rating_distribution": {
+      "1.0": 102080,
+      "2.0": 43034,
+      "3.0": 56307,
+      "4.0": 79381,
+      "5.0": 420726
+    },
+    "unique_asin_count": 115709,
+    "unique_parent_asin_product_count": 112565,
+    "unique_user_count": 631986,
+    "unique_user_product_pair_count": 693929,
+    "user_interactions": {
+      "max": 164,
+      "median": 1.0,
+      "min": 1,
+      "p90": 1.0,
+      "p99": 3.0
+    },
+    "users_without_usable_interactions": 0,
+    "valid_interaction_rows_before_aggregation": 701528
+  },
+  "limitations": [
+    "Unknown users and products have no latent factors and are not assigned fallback predictions.",
+    "Users with one interaction are supported by the configured default but their latent factors are weakly informed.",
+    "Products without observed interactions cannot receive latent factors.",
+    "These samples are model outputs, not evaluation results."
+  ],
+  "matrix": {
+    "csr_storage_bytes": 8079380,
+    "dense_float32_bytes_avoided": 284558016360,
+    "nonzero_interactions": 693929,
+    "shape": [
+      631986,
+      112565
+    ],
+    "sparsity_percent": 99.99902455181706
+  },
+  "method_note": "TruncatedSVD is uncentered sparse matrix factorization; it is not conventional centered-mean SVD or Surprise SVD.",
+  "model": "uncentered_truncated_svd_matrix_factorization",
+  "outputs": {
+    "json_report": "reports/svd_report.json",
+    "markdown_report": "reports/svd_report.md"
+  },
+  "prediction_coverage": {
+    "eligible_user_product_pair_combinations": 71139504090,
+    "minimum_product_interactions": 1,
+    "minimum_user_interactions": 1,
+    "prediction_clipping_enabled": true,
+    "products_with_prediction_support": 112565,
+    "users_with_prediction_support": 631986
+  },
+  "report_version": 1,
+  "reproducibility": {
+    "config_path": "configs\\svd.json",
+    "config_sha256": "f951fdc0a95b703f0c652516f7a79b251dd4b4b8517d804358c4aba5658034c6",
+    "metadata_path": "C:\\Users\\Yash Kumar Roy\\Desktop\\NexaRecommend\\data\\processed\\metadata.parquet",
+    "metadata_sha256": "b2778e4db958fba52e824d96406c00f6d3240ddf324f91b0b7b3fcd7edf31373",
+    "reviews_path": "C:\\Users\\Yash Kumar Roy\\Desktop\\NexaRecommend\\data\\processed\\reviews.parquet",
+    "reviews_sha256": "7c170a6a8d82258aa9f8aeb0885566f85f96cce765758ecedced36de570e2e10"
+  },
+  "result_type": "model outputs, not evaluation results",
+  "sample_recommendations": [
+    {
+      "history_group": "single_interaction",
+      "history_size": 1,
+      "recommendations": [
+        {
+          "parent_asin": "B012Q9NGE4",
+          "predicted_rating": 3.843291088938713,
+          "rank": 1,
+          "title": "Moroccan Argan Oil Shampoo, 8 Fl Oz - Smooths and Repairs - Sulfate Free - Natural - Imported from Morocco by Pure Body Naturals"
+        },
+        {
+          "parent_asin": "B09FFQT1KK",
+          "predicted_rating": 3.8143722265958786,
+          "rank": 2,
+          "title": "Sun Labs Self Tanning Mitt Applicator - 1 Sunless Tanning Mitt for Sun Tanning Lotion"
+        },
+        {
+          "parent_asin": "B07G19ZXWB",
+          "predicted_rating": 3.8087811078876257,
+          "rank": 3,
+          "title": "EmaxDesign Makeup Brushes 17 Pieces Premium Synthetic Foundation Brush Powder Blending Blush Concealer Eye Face Liquid Powder Cream Cosmetics Brushes Kit (Rose Gold)"
+        },
+        {
+          "parent_asin": "B01BJCLNIA",
+          "predicted_rating": 3.8076089583337307,
+          "rank": 4,
+          "title": "Organic Castor Oil - Boost Hair Growth for Hair, Eyelashes & Eyebrows. USDA Certified Organic, 100% Pure, Cold Pressed, Hexane Free. Eyelash Growth Serum & Brow Treatment with Applicator Kit"
+        },
+        {
+          "parent_asin": "B000FEF1V4",
+          "predicted_rating": 3.8044941611588,
+          "rank": 5,
+          "title": "Philips Norelco T980 Turbo Vacuum Trimmer"
+        },
+        {
+          "parent_asin": "B005IYYF5E",
+          "predicted_rating": 3.7976191751658916,
+          "rank": 6,
+          "title": "Shower Cap - Blue Dot Pattern, Vinyl material, elastic band, extra large, large, won’t fall off your head,"
+        },
+        {
+          "parent_asin": "B01DUYNJL4",
+          "predicted_rating": 3.795649517327547,
+          "rank": 7,
+          "title": "Listerine Pump for 1.5 or 1 Liter Bottles (1 Pump)"
+        },
+        {
+          "parent_asin": "B074KD4PX2",
+          "predicted_rating": 3.7924485681578517,
+          "rank": 8,
+          "title": "Electric Portable Bidet"
+        },
+        {
+          "parent_asin": "B06Y44MMT6",
+          "predicted_rating": 3.7893460066989064,
+          "rank": 9,
+          "title": "Segbeauty empty bottle 082"
+        },
+        {
+          "parent_asin": "B0881Y9BLS",
+          "predicted_rating": 3.782845490379259,
+          "rank": 10,
+          "title": "byAlegory Acrylic Medium Eyeshadow Palette Makeup Organizer W/ Removable Dividers Designed To Stand & Lay Flat | 8 Space Organization Container Storage - Fits Standard Size Palettes - Clear"
+        }
+      ]
+    },
+    {
+      "history_group": "two_to_four_interactions",
+      "history_size": 2,
+      "recommendations": [
+        {
+          "parent_asin": "B000FEF1V4",
+          "predicted_rating": 3.7979547213763,
+          "rank": 1,
+          "title": "Philips Norelco T980 Turbo Vacuum Trimmer"
+        },
+        {
+          "parent_asin": "B07MD79GK8",
+          "predicted_rating": 3.7800355661893263,
+          "rank": 2,
+          "title": "xo, Fetti Dinosaur Temporary Tattoos for Kids - 40 styles | Birthday Party Supplies, Dinosaur Party Favors, T-rex Decorations"
+        },
+        {
+          "parent_asin": "B09R9336BK",
+          "predicted_rating": 3.779929571377579,
+          "rank": 3,
+          "title": "(2 Packs) Rice Water Hair Growth Treatment Scalp Spray Infused with Biotin Caffeine for Thinning Hair and Hair Loss - with Castor Oil Rosemary Oil, Hair Growth and Enhancer 3.4 Fl. oz (2 Packs)"
+        },
+        {
+          "parent_asin": "B011JG1K3E",
+          "predicted_rating": 3.7797659638454206,
+          "rank": 4,
+          "title": "Eyelash Growth Serum for Long Eyelashes From Uptown Cosmeceuticals Contains Stem Cell & Myristoyl Pentapeptide-17, Dermatologist Lab Tested Lash & Eyebrow Growth Formula, 4 Months Supply, 3.5ml"
+        },
+        {
+          "parent_asin": "B08RNQNFW1",
+          "predicted_rating": 3.779737297212705,
+          "rank": 5,
+          "title": "Blackhead Remover Vacuum Blackhead removal tool Blackhead Vacuum,USB Rechargeable Face Vacuum Acne Comedone Extractor Tool Pore vacuum Cleanser Suction Tool with LED Display-Suction Force for All Skin"
+        },
+        {
+          "parent_asin": "B06VWPZN56",
+          "predicted_rating": 3.7797221057116985,
+          "rank": 6,
+          "title": "DMSO Cream With Aloe Vera - Lavender Scented, Made With 99.9% Pure Pharmaceutical grade DMSO - 70% DMSO/30% Aloe Vera, Made in USA for Live Better Naturals 4 oz"
+        },
+        {
+          "parent_asin": "B01GS7QKQQ",
+          "predicted_rating": 3.7795789780211635,
+          "rank": 7,
+          "title": "Argan Oil Shampoo and Conditioner Set - Sulfate Free All Natural Hair Repair Treatment, Clarifying Volumizing & Moisturizing, Color Safe, Gentle for Curly & Color Treated Hair Gift Set (2x 8oz)"
+        },
+        {
+          "parent_asin": "B0BV1FPZY6",
+          "predicted_rating": 3.7795673847431317,
+          "rank": 8,
+          "title": "SAUCE BEAUTY Guacamole Whip Hair Mask - Deep Conditioning Hair Mask for All Hair Types w/Avocado, Honey & Argan Oil - 12 Fl Oz Hair Mask for Dry, Damaged & Frizzy Hair (Guacamole)"
+        },
+        {
+          "parent_asin": "B079NV9PBG",
+          "predicted_rating": 3.779548813792644,
+          "rank": 9,
+          "title": "Yes To Face Wipes for Women and Men, Sensitive Facial Cleansing Wipes for use as a Make Up Remover, Cleaning, Soothing, Cucumbers Aloe Vera (Pack of 2)"
+        },
+        {
+          "parent_asin": "B08CKCV9HD",
+          "predicted_rating": 3.7794707517896313,
+          "rank": 10,
+          "title": "Poly Nail Gel Kit Nail Extension Gel Builder, Poly Nail Gel Enhancement System For Nail Art, 6 Crystal Basic Colors Poly Gel 15mL/Each"
+        }
+      ]
+    },
+    {
+      "history_group": "five_or_more_interactions",
+      "history_size": 16,
+      "recommendations": [
+        {
+          "parent_asin": "B08F4Q8ZBR",
+          "predicted_rating": 3.783023200929165,
+          "rank": 1,
+          "title": "YMHPRIDE 4 Pieces Stretch Jersey Turban Head Wrap Knit Headwraps Urban Hair Scarf Solid Color Extra Long Hair Scarf Urban African Head Wrap Head Band Ultra Breathable Soft Turban Tie for Women"
+        },
+        {
+          "parent_asin": "B07G19ZXWB",
+          "predicted_rating": 3.781872105319053,
+          "rank": 2,
+          "title": "EmaxDesign Makeup Brushes 17 Pieces Premium Synthetic Foundation Brush Powder Blending Blush Concealer Eye Face Liquid Powder Cream Cosmetics Brushes Kit (Rose Gold)"
+        },
+        {
+          "parent_asin": "B06Y44MMT6",
+          "predicted_rating": 3.781756052514538,
+          "rank": 3,
+          "title": "Segbeauty empty bottle 082"
+        },
+        {
+          "parent_asin": "B08RNQNFW1",
+          "predicted_rating": 3.7816845269408077,
+          "rank": 4,
+          "title": "Blackhead Remover Vacuum Blackhead removal tool Blackhead Vacuum,USB Rechargeable Face Vacuum Acne Comedone Extractor Tool Pore vacuum Cleanser Suction Tool with LED Display-Suction Force for All Skin"
+        },
+        {
+          "parent_asin": "B074KD4PX2",
+          "predicted_rating": 3.781290997285396,
+          "rank": 5,
+          "title": "Electric Portable Bidet"
+        },
+        {
+          "parent_asin": "B000GBMYC0",
+          "predicted_rating": 3.7810213770717382,
+          "rank": 6,
+          "title": "Braun 8000 360 Complete Foil/Cutter Block for Models 8995, 8985, 8975"
+        },
+        {
+          "parent_asin": "B000FEF1V4",
+          "predicted_rating": 3.7802680459572002,
+          "rank": 7,
+          "title": "Philips Norelco T980 Turbo Vacuum Trimmer"
+        },
+        {
+          "parent_asin": "B01DUYNJL4",
+          "predicted_rating": 3.7801765978801996,
+          "rank": 8,
+          "title": "Listerine Pump for 1.5 or 1 Liter Bottles (1 Pump)"
+        },
+        {
+          "parent_asin": "B01I2MU2JQ",
+          "predicted_rating": 3.780132300686091,
+          "rank": 9,
+          "title": "Sky Organics Fractionated Coconut Oil for Body & Face, 100% Pure to Condition, Soften & Smooth, 16 fl. Oz"
+        },
+        {
+          "parent_asin": "B07TLMZL3T",
+          "predicted_rating": 3.7800686849514022,
+          "rank": 10,
+          "title": "Segbeauty empty bottle 290"
+        }
+      ]
+    }
+  ],
+  "svd": {
+    "actual_components": 32,
+    "explained_variance": [
+      0.06846519559621811,
+      0.05148748308420181,
+      0.05046704784035683,
+      0.04612983390688896,
+      0.042668815702199936,
+      0.0388745479285717,
+      0.03886954113841057,
+      0.034867800772190094,
+      0.03110995888710022,
+      0.030892610549926758,
+      0.03031310625374317,
+      0.02908342331647873,
+      0.028072930872440338,
+      0.026617959141731262,
+      0.026145268231630325,
+      0.02539876662194729,
+      0.024688737466931343,
+      0.024512721225619316,
+      0.024469519034028053,
+      0.02310529351234436,
+      0.02177429012954235,
+      0.021393541246652603,
+      0.021228833124041557,
+      0.020309673622250557,
+      0.019389763474464417,
+      0.019095292314887047,
+      0.018877796828746796,
+      0.01873711310327053,
+      0.018510404974222183,
+      0.017580490559339523,
+      0.016515443101525307,
+      0.01627202332019806
+    ],
+    "explained_variance_ratio": [
+      0.003480312880128622,
+      0.0026172795332968235,
+      0.0025654074270278215,
+      0.002344932407140732,
+      0.00216899742372334,
+      0.00197612214833498,
+      0.0019758676644414663,
+      0.001772445859387517,
+      0.0015814222861081362,
+      0.001570373773574829,
+      0.001540915691293776,
+      0.0014784068334847689,
+      0.0014270400861278176,
+      0.0013530791038647294,
+      0.0013290506321936846,
+      0.0012911035446450114,
+      0.0012550103710964322,
+      0.0012460629222914577,
+      0.0012438667472451925,
+      0.0011745187221094966,
+      0.0011068593012169003,
+      0.0010875046718865633,
+      0.0010791319655254483,
+      0.001032408094033599,
+      0.0009856459219008684,
+      0.0009706770069897175,
+      0.0009596209856681526,
+      0.000952469592448324,
+      0.0009409452322870493,
+      0.0008936746162362397,
+      0.000839534739498049,
+      0.0008271608967334032
+    ],
+    "explained_variance_ratio_sum": 0.047067850828170776,
+    "factor_storage_bytes": 95302528,
+    "global_prediction_offset": 3.779099941253662,
+    "global_prediction_offset_calibration": true,
+    "n_iter": 5,
+    "product_factors_shape": [
+      32,
+      112565
+    ],
+    "random_state": 42,
+    "requested_components": 32,
+    "training_duration_seconds": 14.424061600118876,
+    "user_factors_shape": [
+      631986,
+      32
+    ]
+  }
+}

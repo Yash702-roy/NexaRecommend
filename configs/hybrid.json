@@ -1,0 +1,39 @@
+{
+  "component_configs": {
+    "popularity": "configs/popularity.json",
+    "content_based": "configs/content_based.json",
+    "collaborative": "configs/collaborative.json",
+    "svd": "configs/svd.json"
+  },
+  "hybrid": {
+    "weights": {
+      "popularity": 0.15,
+      "content_based": 0.25,
+      "collaborative": 0.30,
+      "svd": 0.30
+    },
+    "candidate_limits": {
+      "popularity": 100,
+      "content_based": 50,
+      "collaborative": 100,
+      "svd": 100
+    },
+    "top_n": 10,
+    "exclude_rated": true,
+    "content_sources_per_user": 20,
+    "normalization": "candidate_minmax",
+    "error_policy": "continue_and_record",
+    "popularity_fallback": true
+  },
+  "inputs": {
+    "reviews": "data/processed/reviews.parquet",
+    "metadata": "data/processed/metadata.parquet"
+  },
+  "outputs": {
+    "json_report": "reports/hybrid_report.json",
+    "markdown_report": "reports/hybrid_report.md"
+  },
+  "report": {
+    "sample_users_per_history_group": 1
+  }
+}

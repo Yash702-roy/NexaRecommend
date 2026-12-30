@@ -1,0 +1,349 @@
+{
+  "configuration": {
+    "path": "configs\\dataset_inspection.json",
+    "sha256": "d346dcee37227ad32f5195d90f7d6a4d23d11767f8683b256e3d30a2e3073fa9",
+    "values": {
+      "config_version": 1,
+      "inputs": {
+        "metadata": "data/raw/raw_meta_All_Beauty/full-00000-of-00001.parquet",
+        "reviews": "data/raw/raw_review_All_Beauty/full-00000-of-00001.parquet"
+      },
+      "outputs": {
+        "report_json": "reports/data_inspection.json",
+        "report_markdown": "reports/data_inspection.md"
+      }
+    }
+  },
+  "interpretation_notes": [
+    "Nulls, blank strings, empty lists, and the literal string 'None' are counted separately.",
+    "Empty categories are reported as empty lists and are not filled with invented category values.",
+    "Review asin and parent_asin remain distinct identifiers."
+  ],
+  "metadata": {
+    "columns": [
+      {
+        "dtype": "str",
+        "name": "main_category"
+      },
+      {
+        "dtype": "str",
+        "name": "title"
+      },
+      {
+        "dtype": "float64",
+        "name": "average_rating"
+      },
+      {
+        "dtype": "int64",
+        "name": "rating_number"
+      },
+      {
+        "dtype": "object",
+        "name": "features"
+      },
+      {
+        "dtype": "object",
+        "name": "description"
+      },
+      {
+        "dtype": "str",
+        "name": "price"
+      },
+      {
+        "dtype": "object",
+        "name": "images"
+      },
+      {
+        "dtype": "object",
+        "name": "videos"
+      },
+      {
+        "dtype": "str",
+        "name": "store"
+      },
+      {
+        "dtype": "object",
+        "name": "categories"
+      },
+      {
+        "dtype": "str",
+        "name": "details"
+      },
+      {
+        "dtype": "str",
+        "name": "parent_asin"
+      },
+      {
+        "dtype": "str",
+        "name": "bought_together"
+      },
+      {
+        "dtype": "str",
+        "name": "subtitle"
+      },
+      {
+        "dtype": "str",
+        "name": "author"
+      }
+    ],
+    "key": {
+      "column": "parent_asin",
+      "distinct_non_null_count": 112590,
+      "duplicate_row_count": 0,
+      "null_count": 0
+    },
+    "quality_by_column": {
+      "author": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 0,
+        "null": 112590
+      },
+      "average_rating": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 0,
+        "null": 0
+      },
+      "bought_together": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 0,
+        "null": 112590
+      },
+      "categories": {
+        "blank_string": 0,
+        "empty_list": 112590,
+        "literal_none_string": 0,
+        "null": 0
+      },
+      "description": {
+        "blank_string": 0,
+        "empty_list": 93428,
+        "literal_none_string": 0,
+        "null": 0
+      },
+      "details": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 0,
+        "null": 0
+      },
+      "features": {
+        "blank_string": 0,
+        "empty_list": 95213,
+        "literal_none_string": 0,
+        "null": 0
+      },
+      "images": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 0,
+        "null": 0
+      },
+      "main_category": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 0,
+        "null": 0
+      },
+      "parent_asin": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 0,
+        "null": 0
+      },
+      "price": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 94886,
+        "null": 0
+      },
+      "rating_number": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 0,
+        "null": 0
+      },
+      "store": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 3,
+        "null": 11331
+      },
+      "subtitle": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 0,
+        "null": 112590
+      },
+      "title": {
+        "blank_string": 12,
+        "empty_list": 0,
+        "literal_none_string": 0,
+        "null": 0
+      },
+      "videos": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 0,
+        "null": 0
+      }
+    },
+    "row_count": 112590
+  },
+  "parent_asin_relationship": {
+    "all_review_rows_preserved": true,
+    "join_type": "left",
+    "join_validation": "many_to_one",
+    "metadata_parent_asin_duplicate_rows": 0,
+    "metadata_parent_ids_without_reviews": 25,
+    "review_parent_ids_with_metadata": 112565,
+    "review_parent_ids_without_metadata": 0,
+    "review_rows_after_left_join": 701528,
+    "review_rows_before_left_join": 701528
+  },
+  "ratings": {
+    "1.0": 102080,
+    "2.0": 43034,
+    "3.0": 56307,
+    "4.0": 79381,
+    "5.0": 420726
+  },
+  "report_version": 1,
+  "review_identifier_distinction": {
+    "asin_and_parent_asin_are_separate_columns": true,
+    "asin_distinct_non_null_count": 115709,
+    "parent_asin_distinct_non_null_count": 112565
+  },
+  "reviews": {
+    "columns": [
+      {
+        "dtype": "float64",
+        "name": "rating"
+      },
+      {
+        "dtype": "str",
+        "name": "title"
+      },
+      {
+        "dtype": "str",
+        "name": "text"
+      },
+      {
+        "dtype": "object",
+        "name": "images"
+      },
+      {
+        "dtype": "str",
+        "name": "asin"
+      },
+      {
+        "dtype": "str",
+        "name": "parent_asin"
+      },
+      {
+        "dtype": "str",
+        "name": "user_id"
+      },
+      {
+        "dtype": "int64",
+        "name": "timestamp"
+      },
+      {
+        "dtype": "int64",
+        "name": "helpful_vote"
+      },
+      {
+        "dtype": "bool",
+        "name": "verified_purchase"
+      }
+    ],
+    "key": {
+      "column": "parent_asin",
+      "distinct_non_null_count": 112565,
+      "duplicate_row_count": 653962,
+      "null_count": 0
+    },
+    "quality_by_column": {
+      "asin": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 0,
+        "null": 0
+      },
+      "helpful_vote": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 0,
+        "null": 0
+      },
+      "images": {
+        "blank_string": 0,
+        "empty_list": 641844,
+        "literal_none_string": 0,
+        "null": 0
+      },
+      "parent_asin": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 0,
+        "null": 0
+      },
+      "rating": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 0,
+        "null": 0
+      },
+      "text": {
+        "blank_string": 720,
+        "empty_list": 0,
+        "literal_none_string": 30,
+        "null": 0
+      },
+      "timestamp": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 0,
+        "null": 0
+      },
+      "title": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 51,
+        "null": 0
+      },
+      "user_id": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 0,
+        "null": 0
+      },
+      "verified_purchase": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_none_string": 0,
+        "null": 0
+      }
+    },
+    "row_count": 701528
+  },
+  "sources": {
+    "metadata": {
+      "path": "C:\\Users\\Yash Kumar Roy\\Desktop\\NexaRecommend\\data\\raw\\raw_meta_All_Beauty\\full-00000-of-00001.parquet",
+      "sha256": "47bcde071b266bebe22d115b826608e91cceb85cf3c2766aed148fa7bbd2482f",
+      "size_bytes": 59671570
+    },
+    "reviews": {
+      "path": "C:\\Users\\Yash Kumar Roy\\Desktop\\NexaRecommend\\data\\raw\\raw_review_All_Beauty\\full-00000-of-00001.parquet",
+      "sha256": "b40ae565f1073e0b4960e2f424fe0c82f3d270b7c4d00bc9272ddd6a8b7411d7",
+      "size_bytes": 139089758
+    }
+  },
+  "timestamp": {
+    "maximum": 1694219976666,
+    "minimum": 973052658000,
+    "unit_in_source": "milliseconds since Unix epoch"
+  }
+}

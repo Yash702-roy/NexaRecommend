@@ -1,0 +1,832 @@
+{
+  "candidate_limits": {
+    "collaborative": 100,
+    "content_based": 50,
+    "popularity": 100,
+    "svd": 100
+  },
+  "component_fit_diagnostics": {
+    "collaborative": {
+      "aggregated_interaction_count": 693929,
+      "duplicate_policy": "mean",
+      "duplicate_rows_aggregated": 7599,
+      "duplicate_user_product_rows": 7599,
+      "invalid_rating_rows": 0,
+      "item_neighbour_relationships_retained": 14869,
+      "item_similarity_matrix_nnz": 14869,
+      "item_similarity_matrix_shape": [
+        112565,
+        112565
+      ],
+      "item_similarity_sparse_storage_bytes": 569216,
+      "matrix_nnz": 693929,
+      "matrix_shape": [
+        631986,
+        112565
+      ],
+      "matrix_sparsity_percent": 99.99902455181706,
+      "metadata_null_parent_asin_rows": 0,
+      "metadata_product_count": 112590,
+      "null_product_id_rows": 0,
+      "null_rating_rows": 0,
+      "null_user_id_rows": 0,
+      "products_without_metadata": 0,
+      "rating_distribution": {
+        "1.0": 102080,
+        "2.0": 43034,
+        "3.0": 56307,
+        "4.0": 79381,
+        "5.0": 420726
+      },
+      "review_rows": 701528,
+      "similarity_computation_strategy": "full sparse products after memory preflight",
+      "similarity_config": {
+        "max_neighbors": 50,
+        "min_common_users": 2,
+        "min_user_history": 1,
+        "similarity_block_size": 64,
+        "similarity_shrinkage": 10.0,
+        "top_n": 10
+      },
+      "similarity_memory_preflight": {
+        "block_dense_upper_bytes_per_sparse_product": 57633280,
+        "block_size": 64,
+        "directed_pair_nnz_upper_bound_including_diagonal": 513737,
+        "full_item_item_dense_float32_bytes": 50683516900,
+        "full_sparse_products_memory_budget_bytes": 268435456,
+        "two_block_products_dense_upper_bytes": 115266560,
+        "two_full_sparse_products_bytes_upper": 9120320,
+        "undirected_common_product_pair_contributions": 200586,
+        "user_item_dense_float32_bytes": 284558016360
+      },
+      "unique_product_count": 112565,
+      "unique_user_count": 631986,
+      "unique_user_product_pair_count": 693929,
+      "usable_interaction_rows_before_aggregation": 701528,
+      "user_item_sparse_storage_bytes": 8079380,
+      "users_with_sufficient_history": 631986,
+      "users_with_usable_interactions": 631986,
+      "users_without_usable_interactions": 0
+    },
+    "content_based": {
+      "candidate_text_fields_absent_from_metadata": [
+        "brand"
+      ],
+      "catalog_rating_aggregates_used": false,
+      "configured_text_fields_absent_from_metadata": [],
+      "field_quality": {
+        "categories": {
+          "blank_string": 0,
+          "empty_list": 112590,
+          "literal_missing_string": 0,
+          "null": 0,
+          "usable_value": 0
+        },
+        "description": {
+          "blank_string": 0,
+          "empty_list": 93428,
+          "literal_missing_string": 0,
+          "null": 0,
+          "usable_value": 19162
+        },
+        "features": {
+          "blank_string": 0,
+          "empty_list": 95213,
+          "literal_missing_string": 0,
+          "null": 0,
+          "usable_value": 17377
+        },
+        "store": {
+          "blank_string": 0,
+          "empty_list": 0,
+          "literal_missing_string": 5,
+          "null": 11331,
+          "usable_value": 101254
+        },
+        "title": {
+          "blank_string": 12,
+          "empty_list": 0,
+          "literal_missing_string": 0,
+          "null": 0,
+          "usable_value": 112578
+        }
+      },
+      "matrix_data_bytes": 39218904,
+      "matrix_indices_bytes": 19609452,
+      "matrix_indptr_bytes": 450364,
+      "matrix_nnz": 4902363,
+      "matrix_shape": [
+        112590,
+        200000
+      ],
+      "matrix_total_storage_bytes": 59278720,
+      "product_count": 112590,
+      "products_with_nonzero_tfidf_vectors": 112560,
+      "products_with_usable_text": 112588,
+      "products_without_usable_text": 2,
+      "selected_text_fields": [
+        "title",
+        "description",
+        "features",
+        "store"
+      ],
+      "similarity_method": "sparse cosine similarity for one requested source row at a time",
+      "vocabulary_size": 200000
+    },
+    "popularity": {
+      "metadata_duplicate_parent_asin_rows": 0,
+      "metadata_null_parent_asin_rows": 0,
+      "metadata_product_count": 112590,
+      "metadata_products_without_training_reviews": 25,
+      "missing_rating_rows_excluded": 0,
+      "products_with_null_title_after_join": 0,
+      "recommendable_product_count": 112565,
+      "reviewed_product_count": 112565,
+      "reviewed_products_without_metadata": 0,
+      "training_review_rows_received": 701528,
+      "training_review_rows_used": 701528
+    },
+    "svd": {
+      "actual_components": 32,
+      "aggregated_interaction_count": 693929,
+      "duplicate_policy": "mean",
+      "duplicate_rows_aggregated": 7599,
+      "duplicate_user_product_rows": 7599,
+      "explained_variance": [
+        0.06846519559621811,
+        0.05148748308420181,
+        0.05046704784035683,
+        0.04612983390688896,
+        0.042668815702199936,
+        0.0388745479285717,
+        0.03886954113841057,
+        0.034867800772190094,
+        0.03110995888710022,
+        0.030892610549926758,
+        0.03031310625374317,
+        0.02908342331647873,
+        0.028072930872440338,
+        0.026617959141731262,
+        0.026145268231630325,
+        0.02539876662194729,
+        0.024688737466931343,
+        0.024512721225619316,
+        0.024469519034028053,
+        0.02310529351234436,
+        0.02177429012954235,
+        0.021393541246652603,
+        0.021228833124041557,
+        0.020309673622250557,
+        0.019389763474464417,
+        0.019095292314887047,
+        0.018877796828746796,
+        0.01873711310327053,
+        0.018510404974222183,
+        0.017580490559339523,
+        0.016515443101525307,
+        0.01627202332019806
+      ],
+      "explained_variance_ratio": [
+        0.003480312880128622,
+        0.0026172795332968235,
+        0.0025654074270278215,
+        0.002344932407140732,
+        0.00216899742372334,
+        0.00197612214833498,
+        0.0019758676644414663,
+        0.001772445859387517,
+        0.0015814222861081362,
+        0.001570373773574829,
+        0.001540915691293776,
+        0.0014784068334847689,
+        0.0014270400861278176,
+        0.0013530791038647294,
+        0.0013290506321936846,
+        0.0012911035446450114,
+        0.0012550103710964322,
+        0.0012460629222914577,
+        0.0012438667472451925,
+        0.0011745187221094966,
+        0.0011068593012169003,
+        0.0010875046718865633,
+        0.0010791319655254483,
+        0.001032408094033599,
+        0.0009856459219008684,
+        0.0009706770069897175,
+        0.0009596209856681526,
+        0.000952469592448324,
+        0.0009409452322870493,
+        0.0008936746162362397,
+        0.000839534739498049,
+        0.0008271608967334032
+      ],
+      "explained_variance_ratio_sum": 0.047067850828170776,
+      "factor_storage_bytes": 95302528,
+      "global_prediction_offset": 3.779099941253662,
+      "global_prediction_offset_calibration": true,
+      "input_review_rows": 701528,
+      "invalid_rating_rows": 0,
+      "matrix_nnz": 693929,
+      "matrix_shape": [
+        631986,
+        112565
+      ],
+      "matrix_sparse_storage_bytes": 8079380,
+      "matrix_sparsity_percent": 99.99902455181706,
+      "metadata_duplicate_parent_asin_rows": 0,
+      "metadata_null_parent_asin_rows": 0,
+      "min_product_interactions": 1,
+      "min_user_interactions": 1,
+      "null_parent_asin_rows": 0,
+      "null_rating_rows": 0,
+      "null_rows_excluded": 0,
+      "null_user_id_rows": 0,
+      "prediction_clip_range": [
+        1.0,
+        5.0
+      ],
+      "prediction_clipping_enabled": true,
+      "product_factors_shape": [
+        32,
+        112565
+      ],
+      "products_with_prediction_support": 112565,
+      "products_with_usable_interactions": 112565,
+      "products_without_metadata": 0,
+      "rating_distribution": {
+        "1.0": 102080,
+        "2.0": 43034,
+        "3.0": 56307,
+        "4.0": 79381,
+        "5.0": 420726
+      },
+      "requested_components": 32,
+      "supported_user_product_prediction_pairs": 71139504090,
+      "training_duration_seconds": 14.870950100012124,
+      "unique_asin_count": 115709,
+      "unique_product_count": 112565,
+      "unique_user_count": 631986,
+      "unique_user_product_pair_count": 693929,
+      "user_factors_shape": [
+        631986,
+        32
+      ],
+      "users_with_prediction_support": 631986,
+      "users_with_usable_interactions": 631986,
+      "users_without_usable_interactions": 0,
+      "valid_interaction_rows_before_aggregation": 701528
+    }
+  },
+  "component_fit_errors": {},
+  "component_fit_status": {
+    "collaborative": "ready",
+    "content_based": "ready",
+    "popularity": "ready",
+    "svd": "ready"
+  },
+  "component_names": [
+    "popularity",
+    "content_based",
+    "collaborative",
+    "svd"
+  ],
+  "dataset_quality": {
+    "metadata_rows": 112590,
+    "null_parent_asin_rows": 0,
+    "null_rating_rows": 0,
+    "null_user_id_rows": 0,
+    "review_rows": 701528,
+    "unique_parent_asin_products": 112565,
+    "unique_users": 631986,
+    "users_with_one_distinct_interaction": 589163
+  },
+  "fallback_policy": "If no candidate is returned by any personalized model, return normalized popularity candidates labeled popularity_fallback; fallback scores are not represented as personalized model scores.",
+  "model": "weighted_candidate_normalized_hybrid",
+  "normalization": {
+    "constant_candidate_list_value": 0.5,
+    "formula": "(score - candidate_min) / (candidate_max - candidate_min)",
+    "limitation": "Candidate-list min-max values depend on each request's candidate set and are not calibrated probabilities; changing candidate limits can change normalized scores.",
+    "method": "candidate_minmax",
+    "non_finite_policy": "exclude that model candidate score and record invalid count"
+  },
+  "outputs": {
+    "json_report": "reports/hybrid_report.json",
+    "markdown_report": "reports/hybrid_report.md"
+  },
+  "report_version": 1,
+  "reproducibility": {
+    "component_config_sha256": {
+      "collaborative": "32c131cd99bbdc83d3aab4f3cd77035933d5465247b8cffad7efab341c7e538a",
+      "content_based": "36209a7dfe11790981e6ccaaa4f19278d4dfa1c2a6f42e988a1c97bca29b526e",
+      "popularity": "852587e9e8e879a6cab975c8ef79f011a82722bf821357b46574e0966fdf4085",
+      "svd": "f951fdc0a95b703f0c652516f7a79b251dd4b4b8517d804358c4aba5658034c6"
+    },
+    "config_path": "C:\\Users\\Yash Kumar Roy\\Desktop\\NexaRecommend\\configs\\hybrid.json",
+    "config_sha256": "fb222eb06ccde4381826a65eb2314f1257148fe401f9893f6dc3bd7282590114",
+    "content_history_selection": "first distinct parent_asin values in input row order, capped per request",
+    "metadata_path": "C:\\Users\\Yash Kumar Roy\\Desktop\\NexaRecommend\\data\\processed\\metadata.parquet",
+    "metadata_sha256": "b2778e4db958fba52e824d96406c00f6d3240ddf324f91b0b7b3fcd7edf31373",
+    "reviews_path": "C:\\Users\\Yash Kumar Roy\\Desktop\\NexaRecommend\\data\\processed\\reviews.parquet",
+    "reviews_sha256": "7c170a6a8d82258aa9f8aeb0885566f85f96cce765758ecedced36de570e2e10"
+  },
+  "result_type": "model outputs, not evaluation results",
+  "sample_recommendations": [
+    {
+      "diagnostics": {
+        "candidate_counts": {
+          "collaborative": 3,
+          "content_based": 50,
+          "popularity": 100,
+          "svd": 100
+        },
+        "component_errors": {},
+        "component_status": {
+          "collaborative": "available_with_candidates",
+          "content_based": "available_with_candidates",
+          "popularity": "available_with_candidates",
+          "svd": "available_with_candidates"
+        },
+        "fallback_used": false,
+        "invalid_score_counts": {
+          "collaborative": 0,
+          "content_based": 0,
+          "popularity": 0,
+          "svd": 0
+        },
+        "merged_unique_candidate_count": 244,
+        "personalized_candidates_available": true
+      },
+      "history_group": "single_interaction",
+      "history_size": 1,
+      "recommendations": [
+        {
+          "collaborative_score": 0.5,
+          "content_score": null,
+          "contributing_models": [
+            "collaborative",
+            "svd"
+          ],
+          "hybrid_score": 0.44999999999999996,
+          "parent_asin": "B012Q9NGE4",
+          "popularity_score": null,
+          "rank": 1,
+          "svd_score": 1.0,
+          "title": "Moroccan Argan Oil Shampoo, 8 Fl Oz - Smooths and Repairs - Sulfate Free - Natural - Imported from Morocco by Pure Body Naturals"
+        },
+        {
+          "collaborative_score": null,
+          "content_score": 0.7959796627544558,
+          "contributing_models": [
+            "popularity",
+            "content_based"
+          ],
+          "hybrid_score": 0.2778932709372259,
+          "parent_asin": "B002T5NMGS",
+          "popularity_score": 0.5259890349907462,
+          "rank": 2,
+          "svd_score": null,
+          "title": "Black Peel off Mask,Charcoal Blackhead Remover Mask 80 gram"
+        },
+        {
+          "collaborative_score": null,
+          "content_score": 1.0,
+          "contributing_models": [
+            "content_based"
+          ],
+          "hybrid_score": 0.25,
+          "parent_asin": "B011MGAZ3C",
+          "popularity_score": null,
+          "rank": 3,
+          "svd_score": null,
+          "title": "Black MasK Peel Off Mask Blackhead Remover Mask Charcoal Mask, Bamboo Activated Charcoal Face Mask, Deep Pore Cleansing Mask For Face Nose and Acne Treatment With Free Mask Brush 100g"
+        },
+        {
+          "collaborative_score": null,
+          "content_score": 0.9995429003103279,
+          "contributing_models": [
+            "content_based"
+          ],
+          "hybrid_score": 0.24988572507758197,
+          "parent_asin": "B06XTCRYVG",
+          "popularity_score": null,
+          "rank": 4,
+          "svd_score": null,
+          "title": "Blackhead Remover Mask, Peel Off Blackhead Mask, Blackhead Remover - Deep Cleansing Black Mask, Bamboo Activated Charcoal Peel-Off Mask"
+        },
+        {
+          "collaborative_score": null,
+          "content_score": null,
+          "contributing_models": [
+            "popularity",
+            "svd"
+          ],
+          "hybrid_score": 0.24099471916290294,
+          "parent_asin": "B09FFQT1KK",
+          "popularity_score": 0.5097918221920293,
+          "rank": 5,
+          "svd_score": 0.5484198194469951,
+          "title": "Sun Labs Self Tanning Mitt Applicator - 1 Sunless Tanning Mitt for Sun Tanning Lotion"
+        },
+        {
+          "collaborative_score": null,
+          "content_score": 0.7658683113313554,
+          "contributing_models": [
+            "content_based"
+          ],
+          "hybrid_score": 0.19146707783283884,
+          "parent_asin": "B076BNCBWV",
+          "popularity_score": null,
+          "rank": 6,
+          "svd_score": null,
+          "title": "Black Mask, Blackhead Remover Mask, Purifying Peel Off Mask, Charcoal Face Mask for Face Nose Acne Treatment By BigHouse"
+        },
+        {
+          "collaborative_score": null,
+          "content_score": 0.7315458579201751,
+          "contributing_models": [
+            "content_based"
+          ],
+          "hybrid_score": 0.18288646448004378,
+          "parent_asin": "B07F3J3DBJ",
+          "popularity_score": null,
+          "rank": 7,
+          "svd_score": null,
+          "title": "(NEW) Blackhead Remover Mask - Blackhead Peel Off Mask - Activated Charcoal Blackhead Remover –Face Mask, Blackhead Mask - Black Mask Deep Cleaning Facial Mask for Face Nose"
+        },
+        {
+          "collaborative_score": null,
+          "content_score": 0.7315069544966417,
+          "contributing_models": [
+            "content_based"
+          ],
+          "hybrid_score": 0.18287673862416043,
+          "parent_asin": "B01G5YXKOM",
+          "popularity_score": null,
+          "rank": 8,
+          "svd_score": null,
+          "title": "Black Mask Peel Off Mask Purifying Blackhead Remover Mask Deep Pore Cleansing Activated Charcoal Mask for Face Nose, Acne Treatment Oil Control"
+        },
+        {
+          "collaborative_score": null,
+          "content_score": 0.7315069544966417,
+          "contributing_models": [
+            "content_based"
+          ],
+          "hybrid_score": 0.18287673862416043,
+          "parent_asin": "B01L79J68Y",
+          "popularity_score": null,
+          "rank": 9,
+          "svd_score": null,
+          "title": "Black Mask Peel Off Mask Purifying Blackhead Remover Mask Deep Pore Cleansing Activated Charcoal Mask for Face Nose, Acne Treatment Oil Control"
+        },
+        {
+          "collaborative_score": null,
+          "content_score": 0.7138283916083122,
+          "contributing_models": [
+            "content_based"
+          ],
+          "hybrid_score": 0.17845709790207806,
+          "parent_asin": "B071WBXXSR",
+          "popularity_score": null,
+          "rank": 10,
+          "svd_score": null,
+          "title": "Charcoal Mask, Black Mask, Blackhead Remover Mask, Purifying Peel Off Mask, Natural Activated Charcoal Remover Blackhead/Acne Treatment/Oil-Control Deep Cleansing Face Mask Blackhead Mask"
+        }
+      ]
+    },
+    {
+      "diagnostics": {
+        "candidate_counts": {
+          "collaborative": 1,
+          "content_based": 100,
+          "popularity": 100,
+          "svd": 100
+        },
+        "component_errors": {},
+        "component_status": {
+          "collaborative": "available_with_candidates",
+          "content_based": "available_with_candidates",
+          "popularity": "available_with_candidates",
+          "svd": "available_with_candidates"
+        },
+        "fallback_used": false,
+        "invalid_score_counts": {
+          "collaborative": 0,
+          "content_based": 0,
+          "popularity": 0,
+          "svd": 0
+        },
+        "merged_unique_candidate_count": 293,
+        "personalized_candidates_available": true
+      },
+      "history_group": "two_to_four_interactions",
+      "history_size": 2,
+      "recommendations": [
+        {
+          "collaborative_score": 0.5,
+          "content_score": null,
+          "contributing_models": [
+            "collaborative",
+            "svd"
+          ],
+          "hybrid_score": 0.44999999999999996,
+          "parent_asin": "B000FEF1V4",
+          "popularity_score": null,
+          "rank": 1,
+          "svd_score": 1.0,
+          "title": "Philips Norelco T980 Turbo Vacuum Trimmer"
+        },
+        {
+          "collaborative_score": null,
+          "content_score": 1.0,
+          "contributing_models": [
+            "content_based"
+          ],
+          "hybrid_score": 0.25,
+          "parent_asin": "B0001HYKBM",
+          "popularity_score": null,
+          "rank": 2,
+          "svd_score": null,
+          "title": "Philips Norelco 7735X Cool Skin Lotion Dispensing Shaver"
+        },
+        {
+          "collaborative_score": null,
+          "content_score": 0.7780892902703328,
+          "contributing_models": [
+            "content_based"
+          ],
+          "hybrid_score": 0.1945223225675832,
+          "parent_asin": "B000B16AVQ",
+          "popularity_score": null,
+          "rank": 3,
+          "svd_score": null,
+          "title": "Philips Norelco 7745X Cool Skin Lotion Dispensing Cordless Rechargeable Shaver"
+        },
+        {
+          "collaborative_score": null,
+          "content_score": null,
+          "contributing_models": [
+            "popularity"
+          ],
+          "hybrid_score": 0.15,
+          "parent_asin": "B00H3WGN9K",
+          "popularity_score": 1.0,
+          "rank": 4,
+          "svd_score": null,
+          "title": "Organic Luxury Handmade 4 Bar Soap Gift Set by KEOMI NATURALS - Gift Boxed & Ready to Give - 100% Pure Essential Oils - PAMPER THEM w/LUXURY WHILE LIFTING THEIR SPIRITS"
+        },
+        {
+          "collaborative_score": null,
+          "content_score": null,
+          "contributing_models": [
+            "popularity"
+          ],
+          "hybrid_score": 0.14600735614387184,
+          "parent_asin": "B01N47XMWS",
+          "popularity_score": 0.9733823742924789,
+          "rank": 5,
+          "svd_score": null,
+          "title": "1.5\" Heart Shape Kraft Paper Thank You Adhesive Label, 500 Stickers per Roll, Love Shape, 1-1/2 Inch"
+        },
+        {
+          "collaborative_score": null,
+          "content_score": null,
+          "contributing_models": [
+            "popularity"
+          ],
+          "hybrid_score": 0.13057447645246356,
+          "parent_asin": "B07C97XHJH",
+          "popularity_score": 0.8704965096830904,
+          "rank": 6,
+          "svd_score": null,
+          "title": "Unicorn Hair Ties and Bracelet Party Favors - 8 Pack (16 pieces) – Girls Birthday Party - Premium Quality and Unique Design"
+        },
+        {
+          "collaborative_score": null,
+          "content_score": null,
+          "contributing_models": [
+            "popularity"
+          ],
+          "hybrid_score": 0.1275244282856115,
+          "parent_asin": "B0C9CWKY9G",
+          "popularity_score": 0.8501628552374101,
+          "rank": 7,
+          "svd_score": null,
+          "title": "Picoway 20 Pack Mouse Ears Solid Black and Red Bow Headband"
+        },
+        {
+          "collaborative_score": null,
+          "content_score": null,
+          "contributing_models": [
+            "popularity"
+          ],
+          "hybrid_score": 0.12560527584269512,
+          "parent_asin": "B07M6MXTH2",
+          "popularity_score": 0.8373685056179676,
+          "rank": 8,
+          "svd_score": null,
+          "title": "Beinou Hair Bow Holder Unicorn Headband Holder Hair Clips Organizer Metal Hoop Hairbow Hanger Alligater Clips Hair Accessories Storage Hair Barrettes Organizer (Hot Pink)"
+        },
+        {
+          "collaborative_score": null,
+          "content_score": 0.47913898434130936,
+          "contributing_models": [
+            "content_based"
+          ],
+          "hybrid_score": 0.11978474608532734,
+          "parent_asin": "B0007VW9HO",
+          "popularity_score": null,
+          "rank": 9,
+          "svd_score": null,
+          "title": "Philips Norelco 7775X Cool Skin Lotion Dispensing Shaver"
+        },
+        {
+          "collaborative_score": null,
+          "content_score": null,
+          "contributing_models": [
+            "popularity"
+          ],
+          "hybrid_score": 0.11633413469712695,
+          "parent_asin": "B07DT5FHY4",
+          "popularity_score": 0.7755608979808464,
+          "rank": 10,
+          "svd_score": null,
+          "title": "100 Pcs Disposable Eyelash Mascara Brushes Wands Applicator Makeup Kits"
+        }
+      ]
+    },
+    {
+      "diagnostics": {
+        "candidate_counts": {
+          "collaborative": 100,
+          "content_based": 756,
+          "popularity": 100,
+          "svd": 100
+        },
+        "component_errors": {},
+        "component_status": {
+          "collaborative": "available_with_candidates",
+          "content_based": "available_with_candidates",
+          "popularity": "available_with_candidates",
+          "svd": "available_with_candidates"
+        },
+        "fallback_used": false,
+        "invalid_score_counts": {
+          "collaborative": 0,
+          "content_based": 0,
+          "popularity": 0,
+          "svd": 0
+        },
+        "merged_unique_candidate_count": 1046,
+        "personalized_candidates_available": true
+      },
+      "history_group": "five_or_more_interactions",
+      "history_size": 16,
+      "recommendations": [
+        {
+          "collaborative_score": 1.0,
+          "content_score": 0.17291097591601748,
+          "contributing_models": [
+            "content_based",
+            "collaborative"
+          ],
+          "hybrid_score": 0.34322774397900435,
+          "parent_asin": "B08LCB741R",
+          "popularity_score": null,
+          "rank": 1,
+          "svd_score": null,
+          "title": "Microfiber Hair Towel Two Layers Turban Wrap YANJIE Super Absorbent Shower Head Towel Hair Caps with 2 Buttons,Quick Dryer Hat,Bathing Wrapped Cap for Women Girls Mom Daughter(Blue&Purple)"
+        },
+        {
+          "collaborative_score": 1.0,
+          "content_score": 0.14939414823027583,
+          "contributing_models": [
+            "content_based",
+            "collaborative"
+          ],
+          "hybrid_score": 0.33734853705756895,
+          "parent_asin": "B08LZLBXYT",
+          "popularity_score": null,
+          "rank": 2,
+          "svd_score": null,
+          "title": "Hair Drying Towels, METLUCK 3 Pack Hair Wrap Towels Super Absorbent Microfiber Hair Towel with Button Design to Dry Hair Quickly (Gray/Brown/Stripe)"
+        },
+        {
+          "collaborative_score": 1.0,
+          "content_score": null,
+          "contributing_models": [
+            "collaborative"
+          ],
+          "hybrid_score": 0.3,
+          "parent_asin": "B07FPS2VFK",
+          "popularity_score": null,
+          "rank": 3,
+          "svd_score": null,
+          "title": "C'est Moi Vanilla Vibes Sugar Balm Body Scrub | Invigorating & Hydrating Exfoliant, Clinically Tested Non-Toxic Ingredients feat. Organic Shea Butter, Coconut Oil & Avocado Oil, EWG Verified, 6 oz"
+        },
+        {
+          "collaborative_score": 1.0,
+          "content_score": null,
+          "contributing_models": [
+            "collaborative"
+          ],
+          "hybrid_score": 0.3,
+          "parent_asin": "B07HMTLNWH",
+          "popularity_score": null,
+          "rank": 4,
+          "svd_score": null,
+          "title": "Maynice Soft Nature 3D Mink Stripe Lashes WIth Package 1 pair Y50"
+        },
+        {
+          "collaborative_score": 1.0,
+          "content_score": null,
+          "contributing_models": [
+            "collaborative"
+          ],
+          "hybrid_score": 0.3,
+          "parent_asin": "B07NKXCGHK",
+          "popularity_score": null,
+          "rank": 5,
+          "svd_score": null,
+          "title": "LAPCOS 24K Gold Foil Hydrogel Eye Mask (1 Pack) Under Eye Patches for Dark Circles, Puffiness, Fine Lines & Wrinkles - Anti-Aging Korean Eye Patches to Firm & Smooth Under Eye Skin"
+        },
+        {
+          "collaborative_score": 1.0,
+          "content_score": null,
+          "contributing_models": [
+            "collaborative"
+          ],
+          "hybrid_score": 0.3,
+          "parent_asin": "B07SLFWZKN",
+          "popularity_score": null,
+          "rank": 6,
+          "svd_score": null,
+          "title": "Keratin Secrets Do It Yourself Home Keratin System"
+        },
+        {
+          "collaborative_score": 1.0,
+          "content_score": null,
+          "contributing_models": [
+            "collaborative"
+          ],
+          "hybrid_score": 0.3,
+          "parent_asin": "B07XVNJFNF",
+          "popularity_score": null,
+          "rank": 7,
+          "svd_score": null,
+          "title": "100pcs Premium Quality Hair Clips, 20 Glossy Colors Snap Hair Clips, 2 Inch Hair Barrettes with Perfect Grip, Durable Colorful Hair Clips with Smooth Edges for Kids, Girls, Women"
+        },
+        {
+          "collaborative_score": 1.0,
+          "content_score": null,
+          "contributing_models": [
+            "collaborative"
+          ],
+          "hybrid_score": 0.3,
+          "parent_asin": "B082MDFNZM",
+          "popularity_score": null,
+          "rank": 8,
+          "svd_score": null,
+          "title": "Baasha 4 Pcs Paddle Brush Set, Detangling Brush and Hair Comb Set, Thick Hair Brush Set for Men & Women, No More Tangle Hairbrush Comb Set, Hair Care Gift Set Hair Brush Comb Set"
+        },
+        {
+          "collaborative_score": 1.0,
+          "content_score": null,
+          "contributing_models": [
+            "collaborative"
+          ],
+          "hybrid_score": 0.3,
+          "parent_asin": "B0839FY8JG",
+          "popularity_score": null,
+          "rank": 9,
+          "svd_score": null,
+          "title": "AIKIMUSE 10 Piece Nude Matte Pigmented Lipstick Set,Gifts for Women,Velvet Lip Kit Gift Set With Moisturizer Smooth,Waterproof Long Lasting Beauty Cosmetics Makeup Liquid Lipstick Set,8.8 oz"
+        },
+        {
+          "collaborative_score": 1.0,
+          "content_score": null,
+          "contributing_models": [
+            "collaborative"
+          ],
+          "hybrid_score": 0.3,
+          "parent_asin": "B084WT433X",
+          "popularity_score": null,
+          "rank": 10,
+          "svd_score": null,
+          "title": "Think Nature Orange Blossom Shampoo, No Sulfate Paraben, All hair types16.9fl.oz(500ml)"
+        }
+      ]
+    }
+  ],
+  "score_formula": "sum(weight_m * normalized_score_m) over available component scores; missing component scores are omitted, not imputed",
+  "warnings": [
+    "589163 users have only one distinct observed product; personalized predictions for them have limited history.",
+    "Candidate-list min-max normalization is request-relative and not probability calibration."
+  ],
+  "weights": {
+    "collaborative": 0.3,
+    "content_based": 0.25,
+    "popularity": 0.15,
+    "svd": 0.3
+  }
+}

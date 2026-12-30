@@ -1,0 +1,67 @@
+{
+  "evaluation": {
+    "content_sources_per_user": 5,
+    "ks": [
+      5,
+      10,
+      20
+    ],
+    "max_users_per_partition": 500,
+    "minimum_validation_users_for_tuning": 15,
+    "relevance_threshold": 4.0,
+    "seed": 42
+  },
+  "hybrid_weight_candidates": {
+    "balanced": {
+      "collaborative": 0.25,
+      "content_based": 0.25,
+      "popularity": 0.25,
+      "svd": 0.25
+    },
+    "baseline": {
+      "collaborative": 0.3,
+      "content_based": 0.25,
+      "popularity": 0.15,
+      "svd": 0.3
+    },
+    "collaborative_svd_emphasis": {
+      "collaborative": 0.35,
+      "content_based": 0.2,
+      "popularity": 0.1,
+      "svd": 0.35
+    },
+    "content_emphasis": {
+      "collaborative": 0.25,
+      "content_based": 0.4,
+      "popularity": 0.1,
+      "svd": 0.25
+    },
+    "popularity_emphasis": {
+      "collaborative": 0.25,
+      "content_based": 0.2,
+      "popularity": 0.3,
+      "svd": 0.25
+    }
+  },
+  "inputs": {
+    "collaborative_config": "configs/collaborative.json",
+    "content_config": "configs/content_based.json",
+    "hybrid_config": "configs/hybrid.json",
+    "metadata": "data/processed/metadata.parquet",
+    "popularity_config": "configs/popularity.json",
+    "reviews": "data/processed/reviews.parquet",
+    "svd_config": "configs/svd.json"
+  },
+  "outputs": {
+    "effective_config": "reports/evaluation_config.json",
+    "json_report": "reports/evaluation_report.json",
+    "markdown_report": "reports/evaluation_report.md",
+    "metrics_csv": "reports/evaluation_metrics.csv"
+  },
+  "split": {
+    "min_interactions": 3,
+    "test_fraction": 0.1,
+    "train_fraction": 0.8,
+    "validation_fraction": 0.1
+  }
+}

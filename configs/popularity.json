@@ -1,0 +1,14 @@
+{
+  "model": "bayesian_popularity",
+  "prior_weight": 10.0,
+  "top_n": 10,
+  "inputs": {
+    "training_reviews": "data/processed/reviews.parquet",
+    "metadata": "data/processed/metadata.parquet"
+  },
+  "outputs": {
+    "json_report": "reports/popularity_report.json",
+    "markdown_report": "reports/popularity_report.md"
+  },
+  "prior_weight_rationale": "A prior weight of 10 gives the global training mean the same score weight as ten reviews. It moderates small-sample ratings while still allowing well-supported product ratings to dominate; it is a Bayesian smoothing strength, not a review-count cutoff or percentile threshold."
+}

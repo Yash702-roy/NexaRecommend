@@ -1,0 +1,38 @@
+{
+  "inputs": {
+    "reviews": "data/processed/reviews.parquet",
+    "metadata": "data/processed/metadata.parquet",
+    "popularity_config": "configs/popularity.json",
+    "content_config": "configs/content_based.json",
+    "collaborative_config": "configs/collaborative.json",
+    "svd_config": "configs/svd.json",
+    "hybrid_config": "configs/hybrid.json"
+  },
+  "split": {
+    "train_fraction": 0.8,
+    "validation_fraction": 0.1,
+    "test_fraction": 0.1,
+    "min_interactions": 3
+  },
+  "evaluation": {
+    "relevance_threshold": 4.0,
+    "ks": [5, 10, 20],
+    "seed": 42,
+    "max_users_per_partition": 500,
+    "content_sources_per_user": 5,
+    "minimum_validation_users_for_tuning": 15
+  },
+  "hybrid_weight_candidates": {
+    "baseline": {"popularity": 0.15, "content_based": 0.25, "collaborative": 0.30, "svd": 0.30},
+    "balanced": {"popularity": 0.25, "content_based": 0.25, "collaborative": 0.25, "svd": 0.25},
+    "collaborative_svd_emphasis": {"popularity": 0.10, "content_based": 0.20, "collaborative": 0.35, "svd": 0.35},
+    "content_emphasis": {"popularity": 0.10, "content_based": 0.40, "collaborative": 0.25, "svd": 0.25},
+    "popularity_emphasis": {"popularity": 0.30, "content_based": 0.20, "collaborative": 0.25, "svd": 0.25}
+  },
+  "outputs": {
+    "json_report": "reports/evaluation_report.json",
+    "markdown_report": "reports/evaluation_report.md",
+    "metrics_csv": "reports/evaluation_metrics.csv",
+    "effective_config": "reports/evaluation_config.json"
+  }
+}

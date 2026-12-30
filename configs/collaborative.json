@@ -1,0 +1,19 @@
+{
+  "inputs": {
+    "reviews": "data/processed/reviews.parquet",
+    "metadata": "data/processed/metadata.parquet"
+  },
+  "outputs": {
+    "json_report": "reports/collaborative_report.json",
+    "markdown_report": "reports/collaborative_report.md"
+  },
+  "model": {
+    "duplicate_policy": "mean",
+    "max_neighbors": 50,
+    "min_common_users": 2,
+    "similarity_shrinkage": 10.0,
+    "top_n": 10,
+    "min_user_history": 1,
+    "similarity_block_size": 64
+  }
+}

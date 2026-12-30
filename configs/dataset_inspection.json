@@ -1,0 +1,11 @@
+{
+  "config_version": 1,
+  "inputs": {
+    "reviews": "data/raw/raw_review_All_Beauty/full-00000-of-00001.parquet",
+    "metadata": "data/raw/raw_meta_All_Beauty/full-00000-of-00001.parquet"
+  },
+  "outputs": {
+    "report_json": "reports/data_inspection.json",
+    "report_markdown": "reports/data_inspection.md"
+  }
+}

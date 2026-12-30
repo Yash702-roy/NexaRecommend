@@ -1,0 +1,216 @@
+{
+  "configuration": {
+    "path": "configs\\content_based.json",
+    "sample_source_count_requested": 3,
+    "sample_source_count_with_matches": 3,
+    "sha256": "36209a7dfe11790981e6ccaaa4f19278d4dfa1c2a6f42e988a1c97bca29b526e",
+    "text_fields_configured": [
+      "title",
+      "description",
+      "features",
+      "store"
+    ],
+    "tfidf": {
+      "lowercase": true,
+      "max_df": 0.98,
+      "max_features": 200000,
+      "min_df": 2,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "norm": "l2",
+      "stop_words": "english",
+      "sublinear_tf": true
+    },
+    "top_n": 5
+  },
+  "diagnostics": {
+    "candidate_text_fields_absent_from_metadata": [
+      "brand"
+    ],
+    "catalog_rating_aggregates_used": false,
+    "configured_text_fields_absent_from_metadata": [],
+    "field_quality": {
+      "categories": {
+        "blank_string": 0,
+        "empty_list": 112590,
+        "literal_missing_string": 0,
+        "null": 0,
+        "usable_value": 0
+      },
+      "description": {
+        "blank_string": 0,
+        "empty_list": 93428,
+        "literal_missing_string": 0,
+        "null": 0,
+        "usable_value": 19162
+      },
+      "features": {
+        "blank_string": 0,
+        "empty_list": 95213,
+        "literal_missing_string": 0,
+        "null": 0,
+        "usable_value": 17377
+      },
+      "store": {
+        "blank_string": 0,
+        "empty_list": 0,
+        "literal_missing_string": 5,
+        "null": 11331,
+        "usable_value": 101254
+      },
+      "title": {
+        "blank_string": 12,
+        "empty_list": 0,
+        "literal_missing_string": 0,
+        "null": 0,
+        "usable_value": 112578
+      }
+    },
+    "matrix_data_bytes": 39218904,
+    "matrix_indices_bytes": 19609452,
+    "matrix_indptr_bytes": 450364,
+    "matrix_nnz": 4902363,
+    "matrix_shape": [
+      112590,
+      200000
+    ],
+    "matrix_total_storage_bytes": 59278720,
+    "product_count": 112590,
+    "products_with_nonzero_tfidf_vectors": 112560,
+    "products_with_usable_text": 112588,
+    "products_without_usable_text": 2,
+    "selected_text_fields": [
+      "title",
+      "description",
+      "features",
+      "store"
+    ],
+    "similarity_method": "sparse cosine similarity for one requested source row at a time",
+    "vocabulary_size": 200000
+  },
+  "model": "tfidf_item_to_item",
+  "outputs": {
+    "json_report": "reports/content_based_report.json",
+    "markdown_report": "reports/content_based_report.md"
+  },
+  "report_version": 1,
+  "result_type": "item-to-item similarity recommendations; not evaluation results",
+  "sample_similar_products": [
+    {
+      "recommendations": [
+        {
+          "parent_asin": "B07JMM93FG",
+          "rank": 1,
+          "similarity": 0.6070158103785536,
+          "title": "PATANJALI Saundarya Swarn Kanti Fairness Cream, 15gm (Pack of 1)"
+        },
+        {
+          "parent_asin": "B078NCVFHK",
+          "rank": 2,
+          "similarity": 0.5461086524335481,
+          "title": "Patanjali Body Cleanser - Haldi Chandan Kanti, 150 gm (Pack Of 5)"
+        },
+        {
+          "parent_asin": "B07PR77ZBS",
+          "rank": 3,
+          "similarity": 0.5401925993576723,
+          "title": "Patanjali Herbal Mehandi 100 gm (pack of 5)"
+        },
+        {
+          "parent_asin": "B07BZ696RL",
+          "rank": 4,
+          "similarity": 0.5220054203226763,
+          "title": "Patanjali Herbal Kajal (3 Grams)"
+        },
+        {
+          "parent_asin": "B00KVOJJKW",
+          "rank": 5,
+          "similarity": 0.5167783028849479,
+          "title": "Patanjali Divya Badam Rogan 60ml"
+        }
+      ],
+      "source_parent_asin": "0005946468",
+      "source_title": "Patanjali Moisturizer Cream - Pack of 2"
+    },
+    {
+      "recommendations": [
+        {
+          "parent_asin": "9977113351",
+          "rank": 1,
+          "similarity": 0.7873396579242143,
+          "title": "Yardley London Lace Deodorant Spray - for Women (150 ml)"
+        },
+        {
+          "parent_asin": "9932877034",
+          "rank": 2,
+          "similarity": 0.3828498816469686,
+          "title": "Yardley Red Rose Deodorant Bottle for Women, 150 ml (Pack of 2) - HerbalStore_247"
+        },
+        {
+          "parent_asin": "B01MZF9W9B",
+          "rank": 3,
+          "similarity": 0.3707158808789997,
+          "title": "Axe Men's Deodorant, Body Spray Mature 150 ML (Pack Of 2)"
+        },
+        {
+          "parent_asin": "B002EOX2I2",
+          "rank": 4,
+          "similarity": 0.34783055470463853,
+          "title": "Hair Spray Logona 150 ml Spray"
+        },
+        {
+          "parent_asin": "B083WTWQGB",
+          "rank": 5,
+          "similarity": 0.3434338942965189,
+          "title": "Eva Flirty Moves Deodorant Spray For Women - Pack of 2"
+        }
+      ],
+      "source_parent_asin": "0123034892",
+      "source_title": "Yardley Lace Satin Deodorant Spray for women 150 ml (Pack of 2)"
+    },
+    {
+      "recommendations": [
+        {
+          "parent_asin": "B079GX4KDC",
+          "rank": 1,
+          "similarity": 0.6137197020242744,
+          "title": "FABEYA Apple Cider Vinegar Gel, 340 millilitre"
+        },
+        {
+          "parent_asin": "B01N1FTX77",
+          "rank": 2,
+          "similarity": 0.44702809750019906,
+          "title": "TrueCider Gentle Cleansing Kit with Organic Apple Cider Vinegar"
+        },
+        {
+          "parent_asin": "B0BG6WX4DH",
+          "rank": 3,
+          "similarity": 0.44006829017744997,
+          "title": "AG Care Natural Remedy Apple Cider Vinegar Leave On Mist"
+        },
+        {
+          "parent_asin": "B08N2FLVSD",
+          "rank": 4,
+          "similarity": 0.41129427707474664,
+          "title": "Pure Biology Apple Cider Vinegar Clay Face Mask, Exfoliate & Cleanse, Anti Aging Skin Care for Men & Women"
+        },
+        {
+          "parent_asin": "B0779LXFPJ",
+          "rank": 5,
+          "similarity": 0.35184204623225673,
+          "title": "Creme Of Nature Argan Oil Apple Cider Vinegar Rinse 15.5 Ounce (460ml) (2 Pack)"
+        }
+      ],
+      "source_parent_asin": "0124784577",
+      "source_title": "WOW Organics Apple Cider Vinegar Shampoo - 300 mL"
+    }
+  ],
+  "similarity_method": "cosine similarity from one sparse L2-normalized TF-IDF row multiplied by the sparse catalog matrix",
+  "source_file": {
+    "path": "C:\\Users\\Yash Kumar Roy\\Desktop\\NexaRecommend\\data\\processed\\metadata.parquet",
+    "sha256": "b2778e4db958fba52e824d96406c00f6d3240ddf324f91b0b7b3fcd7edf31373",
+    "size_bytes": 54286499
+  }
+}

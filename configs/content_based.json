@@ -1,0 +1,21 @@
+{
+  "model": "tfidf_item_to_item",
+  "metadata_input": "data/processed/metadata.parquet",
+  "outputs": {
+    "json_report": "reports/content_based_report.json",
+    "markdown_report": "reports/content_based_report.md"
+  },
+  "text_fields": ["title", "description", "features", "store"],
+  "tfidf": {
+    "lowercase": true,
+    "stop_words": "english",
+    "ngram_range": [1, 2],
+    "min_df": 2,
+    "max_df": 0.98,
+    "max_features": 200000,
+    "sublinear_tf": true,
+    "norm": "l2"
+  },
+  "top_n": 5,
+  "sample_source_count": 3
+}

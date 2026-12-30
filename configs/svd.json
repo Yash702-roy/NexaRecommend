@@ -1,0 +1,21 @@
+{
+  "inputs": {
+    "reviews": "data/processed/reviews.parquet",
+    "metadata": "data/processed/metadata.parquet"
+  },
+  "outputs": {
+    "json_report": "reports/svd_report.json",
+    "markdown_report": "reports/svd_report.md"
+  },
+  "model": {
+    "n_components": 32,
+    "random_state": 42,
+    "duplicate_policy": "mean",
+    "top_n": 10,
+    "clip_predictions": true,
+    "calibrate_global_offset": true,
+    "min_user_interactions": 1,
+    "min_product_interactions": 1,
+    "n_iter": 5
+  }
+}

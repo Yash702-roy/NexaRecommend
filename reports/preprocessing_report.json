@@ -1,0 +1,66 @@
+{
+  "configuration": {
+    "path": "configs\\preprocessing.json",
+    "sha256": "b4a705725cad8de78f830e6260b905781427465535425613834e88370545895d",
+    "values": {
+      "config_version": 1,
+      "inputs": {
+        "metadata": "data/raw/raw_meta_All_Beauty/full-00000-of-00001.parquet",
+        "reviews": "data/raw/raw_review_All_Beauty/full-00000-of-00001.parquet"
+      },
+      "outputs": {
+        "metadata": "data/processed/metadata.parquet",
+        "report_json": "reports/preprocessing_report.json",
+        "report_markdown": "reports/preprocessing_report.md",
+        "reviews": "data/processed/reviews.parquet"
+      },
+      "transformations": {
+        "add_review_datetime_from_timestamp_milliseconds_utc": true,
+        "normalize_metadata_price_literal_none_to_null": true,
+        "preserve_all_rows": true,
+        "preserve_asin_and_parent_asin_separately": true,
+        "preserve_empty_categories": true,
+        "preserve_null_blank_and_empty_list_representations": true
+      }
+    }
+  },
+  "consequences": [
+    "The exact metadata price string 'None' is represented as a null in the processed output; its count is recorded above.",
+    "A UTC review_datetime column is added from the source millisecond timestamp; the original timestamp is retained.",
+    "Empty categories lists remain empty; no category label is invented.",
+    "Blank strings, other nulls, and empty lists are preserved as provided; only the configured exact metadata price sentinel is normalized.",
+    "Reviews without matching metadata remain in the review output and are counted as unmatched.",
+    "Metadata products without reviews remain in the metadata output and are counted."
+  ],
+  "join": {
+    "key": "parent_asin",
+    "matched_review_rows": 701528,
+    "metadata_products_without_reviews": 25,
+    "review_rows_after": 701528,
+    "review_rows_before": 701528,
+    "type": "left",
+    "unmatched_review_rows": 0,
+    "validation": "many_to_one"
+  },
+  "metadata_rows_after": 112590,
+  "metadata_rows_before": 112590,
+  "outputs": {
+    "metadata": "C:\\Users\\Yash Kumar Roy\\Desktop\\NexaRecommend\\data\\processed\\metadata.parquet",
+    "reviews": "C:\\Users\\Yash Kumar Roy\\Desktop\\NexaRecommend\\data\\processed\\reviews.parquet"
+  },
+  "review_rows_after": 701528,
+  "review_rows_before": 701528,
+  "review_rows_preserved": true,
+  "transformations": {
+    "asin_and_parent_asin_preserved_separately": true,
+    "blank_strings_other_nulls_and_empty_lists_preserved": true,
+    "empty_categories_preserved": true,
+    "empty_categories_replacement_count": 0,
+    "metadata_price_literal_none_to_null_count": 94886,
+    "metadata_rows_dropped": 0,
+    "original_timestamp_retained": true,
+    "review_datetime_added_column": "review_datetime",
+    "review_datetime_added_from_timestamp_milliseconds_utc": true,
+    "review_rows_dropped": 0
+  }
+}

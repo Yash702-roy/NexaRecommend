@@ -1,0 +1,352 @@
+{
+  "dataset": {
+    "asin_and_parent_asin_are_distinct": true,
+    "duplicate_aggregation_policy": "mean",
+    "duplicate_rows_aggregated": 7599,
+    "duplicate_user_product_rows": 7599,
+    "interactions_per_product": {
+      "max": 1962,
+      "median": 2.0,
+      "min": 1,
+      "p90": 11.0,
+      "p99": 73.0
+    },
+    "interactions_per_user": {
+      "max": 165,
+      "median": 1.0,
+      "min": 1,
+      "p90": 1.0,
+      "p99": 3.0
+    },
+    "invalid_rating_rows": 0,
+    "null_parent_asin_rows": 0,
+    "null_rating_rows": 0,
+    "null_rating_rows_excluded": 0,
+    "null_user_id_rows": 0,
+    "products_without_metadata": 0,
+    "rating_distribution": {
+      "1.0": 102080,
+      "2.0": 43034,
+      "3.0": 56307,
+      "4.0": 79381,
+      "5.0": 420726
+    },
+    "review_rows": 701528,
+    "unique_asin_count": 115709,
+    "unique_parent_asin_product_count": 112565,
+    "unique_user_count": 631986,
+    "unique_user_product_pair_count": 693929,
+    "users_without_usable_interactions": 0
+  },
+  "diagnostics": {
+    "aggregated_interaction_count": 693929,
+    "duplicate_policy": "mean",
+    "duplicate_rows_aggregated": 7599,
+    "duplicate_user_product_rows": 7599,
+    "invalid_rating_rows": 0,
+    "item_neighbour_relationships_retained": 14869,
+    "item_similarity_matrix_nnz": 14869,
+    "item_similarity_matrix_shape": [
+      112565,
+      112565
+    ],
+    "item_similarity_sparse_storage_bytes": 569216,
+    "matrix_nnz": 693929,
+    "matrix_shape": [
+      631986,
+      112565
+    ],
+    "matrix_sparsity_percent": 99.99902455181706,
+    "metadata_null_parent_asin_rows": 0,
+    "metadata_product_count": 112590,
+    "null_product_id_rows": 0,
+    "null_rating_rows": 0,
+    "null_user_id_rows": 0,
+    "products_without_metadata": 0,
+    "rating_distribution": {
+      "1.0": 102080,
+      "2.0": 43034,
+      "3.0": 56307,
+      "4.0": 79381,
+      "5.0": 420726
+    },
+    "review_rows": 701528,
+    "similarity_computation_strategy": "full sparse products after memory preflight",
+    "similarity_config": {
+      "max_neighbors": 50,
+      "min_common_users": 2,
+      "min_user_history": 1,
+      "similarity_block_size": 64,
+      "similarity_shrinkage": 10.0,
+      "top_n": 10
+    },
+    "similarity_memory_preflight": {
+      "block_dense_upper_bytes_per_sparse_product": 57633280,
+      "block_size": 64,
+      "directed_pair_nnz_upper_bound_including_diagonal": 513737,
+      "full_item_item_dense_float32_bytes": 50683516900,
+      "full_sparse_products_memory_budget_bytes": 268435456,
+      "two_block_products_dense_upper_bytes": 115266560,
+      "two_full_sparse_products_bytes_upper": 9120320,
+      "undirected_common_product_pair_contributions": 200586,
+      "user_item_dense_float32_bytes": 284558016360
+    },
+    "unique_product_count": 112565,
+    "unique_user_count": 631986,
+    "unique_user_product_pair_count": 693929,
+    "usable_interaction_rows_before_aggregation": 701528,
+    "user_item_sparse_storage_bytes": 8079380,
+    "users_with_sufficient_history": 631986,
+    "users_with_usable_interactions": 631986,
+    "users_without_usable_interactions": 0
+  },
+  "memory_preflight": {
+    "block_dense_upper_bytes_per_sparse_product": 57633280,
+    "block_size": 64,
+    "directed_pair_nnz_upper_bound_including_diagonal": 513737,
+    "full_item_item_dense_float32_bytes": 50683516900,
+    "full_sparse_products_memory_budget_bytes": 268435456,
+    "two_block_products_dense_upper_bytes": 115266560,
+    "two_full_sparse_products_bytes_upper": 9120320,
+    "undirected_common_product_pair_contributions": 200586,
+    "user_item_dense_float32_bytes": 284558016360
+  },
+  "model": "personalized_item_based_collaborative_filtering",
+  "outputs": {
+    "json_report": "reports/collaborative_report.json",
+    "markdown_report": "reports/collaborative_report.md"
+  },
+  "report_version": 1,
+  "reproducibility": {
+    "config_path": "configs\\collaborative.json",
+    "config_sha256": "32c131cd99bbdc83d3aab4f3cd77035933d5465247b8cffad7efab341c7e538a",
+    "metadata_path": "C:\\Users\\Yash Kumar Roy\\Desktop\\NexaRecommend\\data\\processed\\metadata.parquet",
+    "metadata_sha256": "b2778e4db958fba52e824d96406c00f6d3240ddf324f91b0b7b3fcd7edf31373",
+    "reviews_path": "C:\\Users\\Yash Kumar Roy\\Desktop\\NexaRecommend\\data\\processed\\reviews.parquet",
+    "reviews_sha256": "7c170a6a8d82258aa9f8aeb0885566f85f96cce765758ecedced36de570e2e10"
+  },
+  "result_type": "model outputs, not evaluation results",
+  "sample_recommendations": [
+    {
+      "recommendations": [
+        {
+          "parent_asin": "B00DT4757A",
+          "rank": 1,
+          "recommendation_score": 5.0,
+          "title": "Fleece Ear Warmers Headband for Men & Women, Thermal Polar Ear Muffs Warmers Keep You Warm and Cozy for Daily Wear, Sports, Running, Skiing and More"
+        },
+        {
+          "parent_asin": "B00FNTAR3I",
+          "rank": 2,
+          "recommendation_score": 5.0,
+          "title": "Sublime AGELESS LINE SMOOTHER with Hyacare Filler CL, 1 oz. Topical DERMAL FILLER to Reduce, Relax & Fill Wrinkles. Includes Matrixyl and Argireline. 100% Moneyback Guarantee."
+        },
+        {
+          "parent_asin": "B00GPDRFPO",
+          "rank": 3,
+          "recommendation_score": 5.0,
+          "title": "Virgin Moroccan Argan Oil. Pure, Certified Organic, Cold Pressed. Anti-Aging Benefits for Hair, Skin and Nails. Mix into Your Face Mask, Shampoo, Conditioner, or Hair Treatment Products."
+        },
+        {
+          "parent_asin": "B00J2D80W6",
+          "rank": 4,
+          "recommendation_score": 5.0,
+          "title": "2.5% Retinol Cream with Hyaluronic Acid Serum - 97% Natural"
+        },
+        {
+          "parent_asin": "B00JNI1DZQ",
+          "rank": 5,
+          "recommendation_score": 5.0,
+          "title": "Eyelash Curler by Bella and Bear - Your New Lash Curlers Include a Storage Bag and Extra Refill Pads - Curl and Shape Your Eyelashes Without Pinching or Pulling"
+        },
+        {
+          "parent_asin": "B00K58HQRM",
+          "rank": 6,
+          "recommendation_score": 5.0,
+          "title": "Miracalis - Best Face Cream Moisturizer With Advanced Anti Aging Wrinkle Formula. Clinically Proven To Reduce Wrinkle Depth, Smooth Fine Lines & Soften Skin. Cruelty Free, Hypoallergenic"
+        },
+        {
+          "parent_asin": "B00K5RZIKA",
+          "rank": 7,
+          "recommendation_score": 5.0,
+          "title": "Magnetic lashes-magnetic eyelashes, Reusable Natural Full Eye Deluxe Ultra Thin Magnetic eyelashes，one Eyelash Tweezers two Fake Lashes Storage Box -8pcs lashes"
+        },
+        {
+          "parent_asin": "B00KECQ8BY",
+          "rank": 8,
+          "recommendation_score": 5.0,
+          "title": "Dr Song 10% Benzoyl Peroxide Acne Treatment (6oz)"
+        },
+        {
+          "parent_asin": "B00L4HJX7O",
+          "rank": 9,
+          "recommendation_score": 5.0,
+          "title": "OZNaturals Facial Mask - This Moisturizing Face Mask Contains Rosehip Oil, Pro Vitamin B5 & Amino Acids - This Anti Aging Mask Deeply Hydrates Dry Skin For A Healthy Youthful Glow!"
+        },
+        {
+          "parent_asin": "B00MGAJ5GM",
+          "rank": 10,
+          "recommendation_score": 5.0,
+          "title": "Flat Top Foundation Brush Kabuki Set + Free Cleansing Tool for Makeup Brushes & Face! 4 Piece Purple Professional Set For Liquid, Cream, and Powders. Includes: Flat Top Foundation Brush, Angled Blending, Angled Brow, and Spoolie ~ Altair Beauty"
+        }
+      ],
+      "user_history_size": 164
+    },
+    {
+      "recommendations": [
+        {
+          "parent_asin": "B005HJHPCA",
+          "rank": 1,
+          "recommendation_score": 5.0,
+          "title": "CONTROL CORRECTIVE Clear Med 5% Acne Treatment Lotion. 2.5 Oz - Kills Acne Bacteria, Helps Clear & Control Breakouts, Benzoyl Peroxide, 3% Sulfur To Improve Efficacy And Dry Up Blemishes, Penetrates"
+        },
+        {
+          "parent_asin": "B00B9V956O",
+          "rank": 2,
+          "recommendation_score": 5.0,
+          "title": "Pantene Pro-V Ultimate 10 BB Conditioner - 24 fl oz"
+        },
+        {
+          "parent_asin": "B01M1OBRBQ",
+          "rank": 3,
+          "recommendation_score": 5.0,
+          "title": "Real Techniques Bold Metals: Diamond Sponge, Create Shadow or Highlighting, Multi Surfaced for Variety of Application, Synthetic Materials, Latex Free"
+        },
+        {
+          "parent_asin": "B01MQDGB54",
+          "rank": 4,
+          "recommendation_score": 5.0,
+          "title": "Pantene Pro-v Ultimate 10 Bb Conditioner With Pump, 28.9 Fluid Ounce"
+        },
+        {
+          "parent_asin": "B06ZYWVSZY",
+          "rank": 5,
+          "recommendation_score": 5.0,
+          "title": "Alteya Organics Sunscreen Rose Face Cream Spf 30, 50 ML"
+        },
+        {
+          "parent_asin": "B0765N3MX8",
+          "rank": 6,
+          "recommendation_score": 5.0,
+          "title": "Simply Dana Foot Restoration Cream Menthol, Eucalyptus, Coconut Oil & Shea Butter 2 oz (60g)"
+        },
+        {
+          "parent_asin": "B077YR3333",
+          "rank": 7,
+          "recommendation_score": 5.0,
+          "title": "Anti-Aging Hydrating Serum with Natural Mango Micro-beads, Vitamins E and C, Natural and Organic Plant Extracts, Paraben-Free, 30 ml, Made in France, Phytema"
+        },
+        {
+          "parent_asin": "B07D5FBFQ4",
+          "rank": 8,
+          "recommendation_score": 5.0,
+          "title": "Zeitun Natural Anti Cellulite Body Scrub - Organic Coffee Body Scrub Exfoliator With Robusta & Dead Sea Salt - Cinnamon, Ginger And Moisturizing Oils, 7 oz"
+        },
+        {
+          "parent_asin": "B07GDBN9LB",
+          "rank": 9,
+          "recommendation_score": 5.0,
+          "title": "Butecare Eyelash Growth Enhancer & Brow Serum for Long - Amazon Vine"
+        },
+        {
+          "parent_asin": "B07KXM94BT",
+          "rank": 10,
+          "recommendation_score": 5.0,
+          "title": "Makeup Blender Sponge Set - 4 Pack Latex Free Q-Soft Makeup Beauty Foundation Blending Sponge Flawless Smooth Brush for Liquid Foundation BB Creams Powders Concealer (4 Pack)"
+        }
+      ],
+      "user_history_size": 145
+    },
+    {
+      "recommendations": [
+        {
+          "parent_asin": "B005AL5H9S",
+          "rank": 1,
+          "recommendation_score": 5.0,
+          "title": "Besame Cosmetics | Forever Red Lipstick - 1925 | Classic Color Lipstick | Vintage Makeup | Long Lasting Lipstick | Semi Matte Lipstick for Women | Moisturizing Lipstick for Sensitive Skin"
+        },
+        {
+          "parent_asin": "B00FQD0LNW",
+          "rank": 2,
+          "recommendation_score": 5.0,
+          "title": "AGPtEK Handmade Natural Fashion Long False Eyelashes For Makeup (10 Pairs)"
+        },
+        {
+          "parent_asin": "B015A5DGG4",
+          "rank": 3,
+          "recommendation_score": 5.0,
+          "title": "12ML Refillable Perfume Atomizer Bottle for Travel Spray Scent Pump Case Pack of 5"
+        },
+        {
+          "parent_asin": "B01KJPFO9W",
+          "rank": 4,
+          "recommendation_score": 5.0,
+          "title": "Lagunamoon Gel Nail Polish, Soak Off UV LED Nail Manicure Color Gel Polish Varnish Set 6PCS 8ML - Love Spectrum"
+        },
+        {
+          "parent_asin": "B01M24DUXH",
+          "rank": 5,
+          "recommendation_score": 5.0,
+          "title": "Spanature Olive Hand & Body Lotion Travel Size Selection, 4 Pack, Revitalizing Moisturizer for Rough and Dry Skin, Nourishing and Gentle for All Skin Types, Made In Korea - 75 ml/2.53oz"
+        },
+        {
+          "parent_asin": "B01N5SHGS0",
+          "rank": 6,
+          "recommendation_score": 5.0,
+          "title": "Somaluxe Collagen Moisturizer with 3 Types of Collagen Peptides and Hyaluronic Acid, 2 oz"
+        },
+        {
+          "parent_asin": "B06ZYWVSZY",
+          "rank": 7,
+          "recommendation_score": 5.0,
+          "title": "Alteya Organics Sunscreen Rose Face Cream Spf 30, 50 ML"
+        },
+        {
+          "parent_asin": "B0713VF172",
+          "rank": 8,
+          "recommendation_score": 5.0,
+          "title": "Magnesium Serum For Kids - All Natural Rub for Kids and Babies, Toxic Free + Free Magnesium Chart PDF"
+        },
+        {
+          "parent_asin": "B07DKRK8ZW",
+          "rank": 9,
+          "recommendation_score": 5.0,
+          "title": "CESTLV Bamboo Charcoal Toothbrush + Toothpaste Kit (10 Pack Bulk), Hotel Amenities for Guest & Travel, BPA Free, Individually Boxed Dental Kits, Recyclable"
+        },
+        {
+          "parent_asin": "B07DPMKDVH",
+          "rank": 10,
+          "recommendation_score": 5.0,
+          "title": "PARWIN PRO Pro Hair Straightener Flat Iron 1 Inch - Ceramic Flat Iron for All Hair Styles with PTC Heating Auto Off Salon Hair Ion Straightener for Short Hair Black"
+        }
+      ],
+      "user_history_size": 115
+    }
+  ],
+  "similarity": {
+    "formula": "cosine(item rating vectors) * common_users / (common_users + similarity_shrinkage)",
+    "item_neighbour_relationships_retained": 14869,
+    "max_neighbors": 50,
+    "min_common_users": 2,
+    "min_user_history": 1,
+    "similarity_block_size": 64,
+    "similarity_shrinkage": 10.0,
+    "sparse_graph_nnz": 14869,
+    "sparse_graph_shape": [
+      112565,
+      112565
+    ],
+    "sparse_graph_storage_bytes": 569216,
+    "top_n": 10
+  },
+  "user_item_matrix": {
+    "csr_storage_bytes": 8079380,
+    "nonzero_entries": 693929,
+    "shape": [
+      631986,
+      112565
+    ],
+    "sparsity_percent": 99.99902455181706
+  },
+  "users_with_sufficient_recommendation_history": 631986
+}
