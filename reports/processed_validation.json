@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "duplicate_parent_asin_rows": 0,
+    "rows": 112590,
+    "unique_parent_asin": 112590
+  },
+  "review_metadata_join": {
+    "all_review_rows_preserved": true,
+    "matched_review_rows": 701528,
+    "review_rows_after": 701528,
+    "review_rows_before": 701528,
+    "type": "left",
+    "unmatched_review_rows": 0,
+    "validation": "many_to_one"
+  },
+  "reviews": {
+    "null_parent_asin": 0,
+    "rows": 701528,
+    "unique_asin": 115709,
+    "unique_parent_asin": 112565
+  },
+  "sources": {
+    "metadata": {
+      "path": "C:\\Users\\Yash Kumar Roy\\Desktop\\NexaRecommend\\data\\processed\\metadata.parquet",
+      "sha256": "a03012b4bbd6e982222ae517f22d9391024493e99414b7741f7cc97afd26841e"
+    },
+    "reviews": {
+      "path": "C:\\Users\\Yash Kumar Roy\\Desktop\\NexaRecommend\\data\\processed\\reviews.parquet",
+      "sha256": "b6d4294ef9c62e6783fece925d6c5a8b6903218554ee21f0987973b0172f2a45"
+    }
+  },
+  "valid": true,
+  "validation_version": 1
+}

@@ -22,11 +22,11 @@
   "metadata": {
     "columns": [
       {
-        "dtype": "str",
+        "dtype": "object",
         "name": "main_category"
       },
       {
-        "dtype": "str",
+        "dtype": "object",
         "name": "title"
       },
       {
@@ -46,7 +46,7 @@
         "name": "description"
       },
       {
-        "dtype": "str",
+        "dtype": "object",
         "name": "price"
       },
       {
@@ -58,7 +58,7 @@
         "name": "videos"
       },
       {
-        "dtype": "str",
+        "dtype": "object",
         "name": "store"
       },
       {
@@ -66,23 +66,23 @@
         "name": "categories"
       },
       {
-        "dtype": "str",
+        "dtype": "object",
         "name": "details"
       },
       {
-        "dtype": "str",
+        "dtype": "object",
         "name": "parent_asin"
       },
       {
-        "dtype": "str",
+        "dtype": "object",
         "name": "bought_together"
       },
       {
-        "dtype": "str",
+        "dtype": "object",
         "name": "subtitle"
       },
       {
-        "dtype": "str",
+        "dtype": "object",
         "name": "author"
       }
     ],
@@ -223,11 +223,11 @@
         "name": "rating"
       },
       {
-        "dtype": "str",
+        "dtype": "object",
         "name": "title"
       },
       {
-        "dtype": "str",
+        "dtype": "object",
         "name": "text"
       },
       {
@@ -235,15 +235,15 @@
         "name": "images"
       },
       {
-        "dtype": "str",
+        "dtype": "object",
         "name": "asin"
       },
       {
-        "dtype": "str",
+        "dtype": "object",
         "name": "parent_asin"
       },
       {
-        "dtype": "str",
+        "dtype": "object",
         "name": "user_id"
       },
       {

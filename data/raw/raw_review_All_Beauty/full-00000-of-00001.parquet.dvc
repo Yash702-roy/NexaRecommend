@@ -1,0 +1,5 @@
+outs:
+- md5: c39a91a18be942aa4e4b8cb02a2bc079
+  size: 139089758
+  hash: md5
+  path: full-00000-of-00001.parquet

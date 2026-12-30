@@ -8,11 +8,19 @@ __pycache__/
 *.egg-info/
 *.pyc
 
-data/raw/
-data/processed/
+data/raw/*
+!data/raw/raw_review_All_Beauty/
+!data/raw/raw_meta_All_Beauty/
+data/raw/raw_review_All_Beauty/*
+!data/raw/raw_review_All_Beauty/*.dvc
+data/raw/raw_meta_All_Beauty/*
+!data/raw/raw_meta_All_Beauty/*.dvc
+data/processed/*
 models/
 mlruns/
 artifacts/
+.dvc-storage/
+.dvc-site-cache/
 *.db
 
 .DS_Store

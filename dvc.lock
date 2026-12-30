@@ -1,0 +1,102 @@
+schema: '2.0'
+stages:
+  inspect:
+    cmd: python -m nexarecommend.data.inspect_dataset
+    deps:
+    - path: configs/dataset_inspection.json
+      hash: md5
+      md5: c91523756a60b649d01d5bc01e11f124
+      size: 320
+    - path: data/raw/raw_meta_All_Beauty/full-00000-of-00001.parquet
+      hash: md5
+      md5: 7b29fc55e19de5fd77edffea43663fff
+      size: 59671570
+    - path: data/raw/raw_review_All_Beauty/full-00000-of-00001.parquet
+      hash: md5
+      md5: c39a91a18be942aa4e4b8cb02a2bc079
+      size: 139089758
+    - path: src/nexarecommend/data/inspect_dataset.py
+      hash: md5
+      md5: 5c0aa1cc1fea5ff9c73381001ac451cc
+      size: 1624
+    - path: src/nexarecommend/data/inspection.py
+      hash: md5
+      md5: 4c44329046f9748ae3aa06a177231478
+      size: 9656
+    outs:
+    - path: reports/data_inspection.json
+      hash: md5
+      md5: cbbc98c6f5f04db362907f11ba1d2cc3
+      size: 8476
+    - path: reports/data_inspection.md
+      hash: md5
+      md5: 90131d2f503d31364e0a354d653a637b
+      size: 2754
+  preprocess:
+    cmd: python -m nexarecommend.data.preprocess_dataset
+    deps:
+    - path: configs/preprocessing.json
+      hash: md5
+      md5: 0bf94046870c70a90b126493ceafc970
+      size: 769
+    - path: data/raw/raw_meta_All_Beauty/full-00000-of-00001.parquet
+      hash: md5
+      md5: 7b29fc55e19de5fd77edffea43663fff
+      size: 59671570
+    - path: data/raw/raw_review_All_Beauty/full-00000-of-00001.parquet
+      hash: md5
+      md5: c39a91a18be942aa4e4b8cb02a2bc079
+      size: 139089758
+    - path: src/nexarecommend/data/preprocess_dataset.py
+      hash: md5
+      md5: 6cef4cb988b9853a3c937de06ab4b8c9
+      size: 888
+    - path: src/nexarecommend/data/preprocessing.py
+      hash: md5
+      md5: 8864dbd97eac022a6813f0b6aad65b98
+      size: 9862
+    outs:
+    - path: data/processed/metadata.parquet
+      hash: md5
+      md5: c21179819bff60a4a93a793a80db2084
+      size: 54960081
+    - path: data/processed/reviews.parquet
+      hash: md5
+      md5: 65a00078897b70a7139a86f4b6ddb53a
+      size: 132792107
+    - path: reports/preprocessing_report.json
+      hash: md5
+      md5: 5e610eac457ea1e7cdb90644a073b9c4
+      size: 2932
+    - path: reports/preprocessing_report.md
+      hash: md5
+      md5: 037f1ff6315270e77ec689958e65c996
+      size: 881
+  validate_processed:
+    cmd: python -m nexarecommend.data.validate_processed
+    deps:
+    - path: configs/preprocessing.json
+      hash: md5
+      md5: 0bf94046870c70a90b126493ceafc970
+      size: 769
+    - path: data/processed/metadata.parquet
+      hash: md5
+      md5: c21179819bff60a4a93a793a80db2084
+      size: 54960081
+    - path: data/processed/reviews.parquet
+      hash: md5
+      md5: 65a00078897b70a7139a86f4b6ddb53a
+      size: 132792107
+    - path: reports/preprocessing_report.json
+      hash: md5
+      md5: 5e610eac457ea1e7cdb90644a073b9c4
+      size: 2932
+    - path: src/nexarecommend/data/validate_processed.py
+      hash: md5
+      md5: 5da26481ae5392c5b1ae92e64c6d25b8
+      size: 5322
+    outs:
+    - path: reports/processed_validation.json
+      hash: md5
+      md5: d6e206d0c139d3ab82a02878d2eb37d4
+      size: 1014

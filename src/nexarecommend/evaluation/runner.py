@@ -568,11 +568,32 @@ def render_markdown(report: dict[str, Any]) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", default="configs/evaluation.json")
+    parser.add_argument("--mlflow", action="store_true", help="Log the completed evaluation to MLflow")
+    parser.add_argument("--mlflow-experiment", help="Override the MLflow experiment name")
     args = parser.parse_args()
     report = run_evaluation(args.config)
     print(f"Evaluation report: reports/evaluation_report.json")
     print(f"Partitions: {report['split']['partition_rows']}")
     print(f"Evaluated validation/test users: {report['evaluation_sample']['validation_users_evaluated']}/{report['evaluation_sample']['test_users_evaluated']}")
+    if args.mlflow:
+        from nexarecommend.evaluation.mlflow_tracking import log_evaluation_runs
+
+        config_path = Path(args.config).resolve()
+        config = json.loads(config_path.read_text(encoding="utf-8"))
+        root = config_path.parent.parent
+        artifact_paths = {
+            label: _resolve(root, value)
+            for label, value in config["outputs"].items()
+            if label in {"json_report", "markdown_report", "metrics_csv", "effective_config"}
+        }
+        run_ids = log_evaluation_runs(
+            report,
+            config,
+            artifact_paths,
+            root=root,
+            experiment_name=args.mlflow_experiment,
+        )
+        print(f"MLflow runs: {', '.join(run_ids)}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,40 @@
+stages:
+  inspect:
+    cmd: python -m nexarecommend.data.inspect_dataset
+    deps:
+      - configs/dataset_inspection.json
+      - data/raw/raw_review_All_Beauty/full-00000-of-00001.parquet
+      - data/raw/raw_meta_All_Beauty/full-00000-of-00001.parquet
+      - src/nexarecommend/data/inspect_dataset.py
+      - src/nexarecommend/data/inspection.py
+    outs:
+      - reports/data_inspection.json:
+          cache: false
+      - reports/data_inspection.md:
+          cache: false
+  preprocess:
+    cmd: python -m nexarecommend.data.preprocess_dataset
+    deps:
+      - configs/preprocessing.json
+      - data/raw/raw_review_All_Beauty/full-00000-of-00001.parquet
+      - data/raw/raw_meta_All_Beauty/full-00000-of-00001.parquet
+      - src/nexarecommend/data/preprocess_dataset.py
+      - src/nexarecommend/data/preprocessing.py
+    outs:
+      - data/processed/reviews.parquet
+      - data/processed/metadata.parquet
+      - reports/preprocessing_report.json:
+          cache: false
+      - reports/preprocessing_report.md:
+          cache: false
+  validate_processed:
+    cmd: python -m nexarecommend.data.validate_processed
+    deps:
+      - configs/preprocessing.json
+      - data/processed/reviews.parquet
+      - data/processed/metadata.parquet
+      - reports/preprocessing_report.json
+      - src/nexarecommend/data/validate_processed.py
+    outs:
+      - reports/processed_validation.json:
+          cache: false
