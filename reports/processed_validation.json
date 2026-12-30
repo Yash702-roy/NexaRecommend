@@ -21,11 +21,11 @@
   },
   "sources": {
     "metadata": {
-      "path": "C:\\Users\\Yash Kumar Roy\\Desktop\\NexaRecommend\\data\\processed\\metadata.parquet",
+      "path": "data/processed/metadata.parquet",
       "sha256": "a03012b4bbd6e982222ae517f22d9391024493e99414b7741f7cc97afd26841e"
     },
     "reviews": {
-      "path": "C:\\Users\\Yash Kumar Roy\\Desktop\\NexaRecommend\\data\\processed\\reviews.parquet",
+      "path": "data/processed/reviews.parquet",
       "sha256": "b6d4294ef9c62e6783fece925d6c5a8b6903218554ee21f0987973b0172f2a45"
     }
   },

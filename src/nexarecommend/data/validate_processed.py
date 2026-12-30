@@ -109,8 +109,10 @@ def validate_processed(config_path: str | Path, output_path: str | Path) -> dict
         expected_metadata_rows=preprocessing_report["metadata_rows_after"],
     )
     report["sources"] = {
-        "reviews": {"path": str(review_path), "sha256": _sha256(review_path)},
-        "metadata": {"path": str(metadata_path), "sha256": _sha256(metadata_path)},
+        # Keep report paths portable across workstations. The config already
+        # provides the canonical path strings used to resolve these files.
+        "reviews": {"path": str(outputs["reviews"]), "sha256": _sha256(review_path)},
+        "metadata": {"path": str(outputs["metadata"]), "sha256": _sha256(metadata_path)},
     }
     destination = _resolve(root, str(output_path))
     destination.parent.mkdir(parents=True, exist_ok=True)

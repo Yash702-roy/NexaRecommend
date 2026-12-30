@@ -93,10 +93,10 @@ stages:
       size: 2932
     - path: src/nexarecommend/data/validate_processed.py
       hash: md5
-      md5: 5da26481ae5392c5b1ae92e64c6d25b8
-      size: 5322
+      md5: 1836fe77adfd7ac242a37326d9c1373b
+      size: 5487
     outs:
     - path: reports/processed_validation.json
       hash: md5
-      md5: d6e206d0c139d3ab82a02878d2eb37d4
-      size: 1014
+      md5: 0a3828deaa5167d469cd2d44c70c1a37
+      size: 908
