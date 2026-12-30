@@ -4,7 +4,7 @@ NexaRecommend is an intelligent hybrid recommendation engine for the Amazon Revi
 
 ## Current status
 
-Milestones 1–8 are implemented. Milestone 8 adds a reproducible chronological evaluation; its sample size and measured results are documented in `reports/evaluation_report.md`.
+Milestones 1–12 are implemented. The project includes data inspection and preprocessing, four recommendation approaches, hybrid ranking, offline evaluation, a FastAPI service, a Streamlit interface, Docker deployment, and MLflow/DVC integration. Final testing and GitHub preparation are in progress.
 
 ## Project layout
 
@@ -113,7 +113,7 @@ Generate interaction, sparse-memory, similarity, and sample recommendation repor
 python -m nexarecommend.recommenders.collaborative_report
 ```
 
-This is a personalized model for users with known interactions. It has no user cold-start solution; formal ranking evaluation remains a later milestone. Catalog products without observed user interactions cannot acquire collaborative evidence.
+This is a personalized model for users with known interactions. It has no user cold-start solution. Its ranking performance is evaluated in the offline evaluation pipeline; see `reports/evaluation_report.md` for measured results and limitations. Catalog products without observed user interactions cannot acquire collaborative evidence.
 
 ## TruncatedSVD matrix factorization
 
@@ -123,7 +123,7 @@ This is a personalized model for users with known interactions. It has no user c
 
 Null user IDs, product IDs, and ratings are excluded and counted. Invalid non-null ratings are rejected. Repeated user-product ratings are combined by configurable mean (default) or median. `parent_asin` identifies products; `asin` stays separate. Metadata supplies titles only, and products missing metadata remain in recommendations with null titles. New users and products without observed interactions have no factors or fallback predictions. Predictions are clipped to [1, 5] by default; set `clip_predictions` to false to receive the raw reconstruction.
 
-The ratings matrix stays CSR sparse during factorization. The user latent-factor array and product factor matrix are dense but are much smaller than the user-item matrix. `recommend` reconstructs one user's product score vector at a time, excludes already-rated products by default, and resolves ties by `parent_asin`. SVD does not solve cold start and users with one rating can have unreliable predictions. No accuracy or ranking improvement is claimed; formal evaluation is planned separately.
+The ratings matrix stays CSR sparse during factorization. The user latent-factor array and product factor matrix are dense but are much smaller than the user-item matrix. `recommend` reconstructs one user's product score vector at a time, excludes already-rated products by default, and resolves ties by `parent_asin`. SVD does not solve cold start and users with one rating can have unreliable predictions. Rating-prediction and ranking results are reported in the offline evaluation outputs. Rating metrics apply only to supported user-product pairs; see `reports/evaluation_report.md` for results and limitations.
 
 ```python
 import pandas as pd
@@ -167,7 +167,7 @@ Generate sample outputs and component availability diagnostics from the processe
 python -m nexarecommend.recommenders.hybrid_report
 ```
 
-The report labels examples as model outputs, not evaluation results. Hybrid quality and comparison to individual recommenders remain unmeasured until Milestone 8.
+Hybrid performance is measured through the chronological offline evaluation pipeline and compared with individual recommenders. Results are documented in `reports/evaluation_report.md`. Interpret these results in the context of the 500-user validation/test samples and limited availability of relevant recommendation candidates.
 
 ## Environment setup
 
@@ -191,6 +191,19 @@ python -m pytest
 ## Dataset
 
 Place the Amazon Reviews 2023 All_Beauty review and metadata parquet files under `data/raw/`. Raw and processed datasets are intentionally excluded from version control. The existing dataset verification notebook is `notebooks/00_dataset_verification.ipynb`.
+
+### Dataset attribution
+
+This project uses the **Amazon Reviews 2023** dataset, collected by McAuley Lab. The selected category is `All_Beauty`.
+
+- Official dataset website: https://amazon-reviews-2023.github.io/
+- Dataset repository: https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023
+
+Please refer to the original dataset source for its usage terms and attribution requirements.
+
+**Research paper:**
+
+Hou, Y., Li, J., He, Z., Yan, A., Chen, X., & McAuley, J. (2024). *Bridging Language and Items for Retrieval and Recommendation*. arXiv:2403.03952.
 
 ## Inspect and preprocess the dataset
 
